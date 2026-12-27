@@ -1,0 +1,192 @@
+LTspice 26.2.1 for Windows
+Circuit: CheckSupply.cir
+Start Time: Sun Dec 27 12:43:42 2026
+Options:plotwinsize=0
+
+.step trial=1
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step trial=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step trial=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step trial=4
+Direct Newton iteration succeeded in finding operating point.
+
+.step trial=5
+Direct Newton iteration succeeded in finding operating point.
+
+Files loaded:
+CheckSupply.cir
+LTspice/lib/sub/LT1963.lib
+LTspice/lib/sub/LT1962-1.8.sub
+
+
+Measurement: min33
+  step	MIN(V(v33))	FROM	TO
+     1	3.29092097282	0.014	0.78
+     2	3.28347945213	0.014	0.78
+     3	3.29268503189	0.014	0.78
+     4	3.29087352753	0.014	0.78
+     5	3.28071165085	0.014	0.78
+
+Measurement: max33
+  step	MAX(V(v33))	FROM	TO
+     1	3.33052158356	0	0.78
+     2	3.33767867088	0	0.78
+     3	3.32881689072	0	0.78
+     4	3.33065867424	0	0.78
+     5	3.34008288383	0	0.78
+
+Measurement: min18
+  step	MIN(V(v18))	FROM	TO
+     1	1.8118237257	0.014	0.78
+     2	1.81164455414	0.014	0.78
+     3	1.8118519783	0.014	0.78
+     4	1.81182312965	0.014	0.78
+     5	1.81155061722	0.014	0.78
+
+Measurement: max18
+  step	MAX(V(v18))	FROM	TO
+     1	1.81759619713	0	0.78
+     2	1.81473195553	0	0.78
+     3	1.81861126423	0	0.78
+     4	1.81707918644	0	0.78
+     5	1.81448185444	0	0.78
+
+Measurement: start33
+  step	V(v33)=3.1
+     1	0.00758176701931
+     2	0.00757423742894
+     3	0.00758575366484
+     4	0.00795696127311
+     5	0.00719853503562
+
+Measurement: start18
+  step	V(v18)=1.71
+     1	0.00630724576691
+     2	0.00629969065914
+     3	0.00631308514819
+     4	0.00662045991611
+     5	0.00598704935018
+
+Measurement: en06
+  step	V(en)=.6
+     1	0.359436095259
+     2	0.159145183573
+     3	0.709738036035
+     4	0.359697713161
+     5	0.158979185047
+
+Measurement: en75
+  step	V(en)=2.475
+     1	0.37118716286
+     2	0.16961638135
+     3	0.722793968307
+     4	0.370167909173
+     5	0.170731340292
+
+Measurement: release_margin
+  step	en06-start33
+     1	0.351854328239
+     2	0.151570946144
+     3	0.70215228237
+     4	0.351740751888
+     5	0.151780650011
+
+Measurement: ramp18
+  step	ramp18	FROM	TO
+     1	0.000510682414129	0.0056903762459	0.00620105866003
+     2	0.000571676905888	0.00562037260119	0.00619204950707
+     3	0.000492609155701	0.00571454199068	0.00620715114638
+     4	0.000540175666231	0.00596843432312	0.00650860998935
+     5	0.000555568628373	0.00532905467835	0.00588462330672
+
+Measurement: peak_in
+  step	MAX(-I(VUSB))	FROM	TO
+     1	0.790672838688	0	0.78
+     2	0.734328269958	0	0.78
+     3	0.825714826584	0	0.78
+     4	0.736726045609	0	0.78
+     5	0.742240965366	0	0.78
+
+Measurement: switch_start
+  step	MAX(I(Vsense))	FROM	TO
+     1	0.462774902582	0.001	0.014
+     2	0.272651463747	0.001	0.014
+     3	0.523076295853	0.001	0.014
+     4	0.43634185195	0.001	0.014
+     5	0.241968885064	0.001	0.014
+
+Measurement: vbus_min
+  step	MIN(V(vbus))	FROM	TO
+     1	4.88139915466	0.014	0.78
+     2	4.49298524857	0.014	0.78
+     3	5.1839427948	0.014	0.78
+     4	4.81581830978	0.014	0.78
+     5	4.49021577835	0.014	0.78
+
+Measurement: rail33_loaded
+  step	AVG(V(v33))	FROM	TO
+     1	3.31078627308	0.762	0.763
+     2	3.3109513602	0.762	0.763
+     3	3.31070690875	0.762	0.763
+     4	3.31083940707	0.762	0.763
+     5	3.31095134797	0.762	0.763
+
+Measurement: rail18_loaded
+  step	AVG(V(v18))	FROM	TO
+     1	1.81196405811	0.762	0.763
+     2	1.81196409125	0.762	0.763
+     3	1.81196404853	0.762	0.763
+     4	1.81196408183	0.762	0.763
+     5	1.8119640918	0.762	0.763
+
+Measurement: p6_proxy
+  step	AVG(V(vin)-V(v33))*I(Vsense)	FROM	TO
+     1	0.862483108215	0.762	0.763
+     2	0.649695910163	0.762	0.763
+     3	1.0218875854	0.762	0.763
+     4	0.825878398222	0.762	0.763
+     5	0.649696030436	0.762	0.763
+
+Measurement: adc1
+  step	V(A1)	at
+     1	2.0910243988	0.763
+     2	2.09112882614	0.763
+     3	2.0909743309	0.763
+     4	2.09105801582	0.763
+     5	2.09112882614	0.763
+
+Measurement: adc6
+  step	V(A6)	at
+     1	0.245250214432	0.763
+     2	0.245261684658	0.763
+     3	0.24524455309	0.763
+     4	0.245253781344	0.763
+     5	0.245261693651	0.763
+
+Measurement: high_before_load
+  step	V(en)	at
+     1	3.31232738495	0.755
+     2	3.31239032745	0.755
+     3	3.26615993373	0.755
+     4	3.31233048439	0.755
+     5	3.31239032745	0.755
+
+Measurement: release_delay
+  step	en75-start33
+     1	0.363605395841
+     2	0.162042143921
+     3	0.715208214643
+     4	0.3622109479
+     5	0.163532805256
+
+Total elapsed time: 9.184 seconds.

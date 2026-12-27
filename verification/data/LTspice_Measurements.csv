@@ -1,0 +1,525 @@
+﻿Circuit,Trial,Measurement,Reading,Unit,Description,Test condition,Original SI value,SI unit,Source log
+BusFinal,1,rise_sda_l_1,78.1348106674,ns,SDA at IMU 30–70% rise time on edge 1,"Nominal, 25 pF per side",7.81348106674e-08,s,BusFinal.log
+BusFinal,1,fall_sda_l_1,17.1210999019,ns,SDA at IMU 70–30% fall time on edge 1,"Nominal, 25 pF per side",1.71210999019e-08,s,BusFinal.log
+BusFinal,1,rise_sda_l_2,90.1685793629,ns,SDA at IMU 30–70% rise time on edge 2,"Nominal, 25 pF per side",9.01685793629e-08,s,BusFinal.log
+BusFinal,1,fall_sda_l_2,61.0347464967,ns,SDA at IMU 70–30% fall time on edge 2,"Nominal, 25 pF per side",6.10347464967e-08,s,BusFinal.log
+BusFinal,1,rise_sda_h_1,71.1014442754,ns,SDA at ESP32 30–70% rise time on edge 1,"Nominal, 25 pF per side",7.11014442754e-08,s,BusFinal.log
+BusFinal,1,fall_sda_h_1,13.1518917527,ns,SDA at ESP32 70–30% fall time on edge 1,"Nominal, 25 pF per side",1.31518917527e-08,s,BusFinal.log
+BusFinal,1,rise_sda_h_2,71.0972918552,ns,SDA at ESP32 30–70% rise time on edge 2,"Nominal, 25 pF per side",7.10972918552e-08,s,BusFinal.log
+BusFinal,1,fall_sda_h_2,15.7647546536,ns,SDA at ESP32 70–30% fall time on edge 2,"Nominal, 25 pF per side",1.57647546536e-08,s,BusFinal.log
+BusFinal,1,rise_scl_l_1,78.1350076272,ns,SCL at IMU 30–70% rise time on edge 1,"Nominal, 25 pF per side",7.81350076272e-08,s,BusFinal.log
+BusFinal,1,fall_scl_l_1,17.0953852737,ns,SCL at IMU 70–30% fall time on edge 1,"Nominal, 25 pF per side",1.70953852737e-08,s,BusFinal.log
+BusFinal,1,rise_scl_h_1,71.101395998,ns,SCL at ESP32 30–70% rise time on edge 1,"Nominal, 25 pF per side",7.1101395998e-08,s,BusFinal.log
+BusFinal,1,fall_scl_h_1,12.3458116968,ns,SCL at ESP32 70–30% fall time on edge 1,"Nominal, 25 pF per side",1.23458116968e-08,s,BusFinal.log
+BusFinal,1,rise_int_h_1,714.185296449,ns,INT at ESP32 30–70% rise time on edge 1,"Nominal, 25 pF per side",7.14185296449e-07,s,BusFinal.log
+BusFinal,1,low_sda_l,0.100719243288,V,SDA at IMU maximum steady low voltage,"Nominal, 25 pF per side",0.100719243288,V,BusFinal.log
+BusFinal,1,low_sda_h,0.27606844902,V,SDA at ESP32 maximum steady low voltage,"Nominal, 25 pF per side",0.27606844902,V,BusFinal.log
+BusFinal,1,low_scl_l,0.100719243288,V,SCL at IMU maximum steady low voltage,"Nominal, 25 pF per side",0.100719243288,V,BusFinal.log
+BusFinal,1,low_int_h,0.0743654817343,V,INT at ESP32 maximum steady low voltage,"Nominal, 25 pF per side",0.0743654817343,V,BusFinal.log
+BusFinal,1,low_int_l,0.0742704644799,V,INT at IMU maximum steady low voltage,"Nominal, 25 pF per side",0.0742704644799,V,BusFinal.log
+BusFinal,1,sda_current,2.06769467331,mA,Maximum steady SDA sink current at IMU,"Nominal, 25 pF per side",0.00206769467331,A,BusFinal.log
+BusFinal,1,irq_current,0.225062001846,mA,Maximum steady interrupt sink current at IMU,"Nominal, 25 pF per side",0.000225062001846,A,BusFinal.log
+BusFinal,1,irq_high,3.30021214485,V,Interrupt high at ESP32 at 64 µs,"Nominal, 25 pF per side",3.30021214485,V,BusFinal.log
+BusFinal,1,scl_high,1.79999995232,V,SCL high at IMU at 12 µs,"Nominal, 25 pF per side",1.79999995232,V,BusFinal.log
+BusFinal,1,sda_high,3.29999995232,V,SDA high at ESP32 at 20 µs,"Nominal, 25 pF per side",3.29999995232,V,BusFinal.log
+BusFinal,2,rise_sda_l_1,129.233693047,ns,SDA at IMU 30–70% rise time on edge 1,60 pF per side,1.29233693047e-07,s,BusFinal.log
+BusFinal,2,fall_sda_l_1,19.4866403412,ns,SDA at IMU 70–30% fall time on edge 1,60 pF per side,1.94866403412e-08,s,BusFinal.log
+BusFinal,2,rise_sda_l_2,134.265435091,ns,SDA at IMU 30–70% rise time on edge 2,60 pF per side,1.34265435091e-07,s,BusFinal.log
+BusFinal,2,fall_sda_l_2,79.5844854866,ns,SDA at IMU 70–30% fall time on edge 2,60 pF per side,7.95844854866e-08,s,BusFinal.log
+BusFinal,2,rise_sda_h_1,136.73596985,ns,SDA at ESP32 30–70% rise time on edge 1,60 pF per side,1.3673596985e-07,s,BusFinal.log
+BusFinal,2,fall_sda_h_1,16.6595819584,ns,SDA at ESP32 70–30% fall time on edge 1,60 pF per side,1.66595819584e-08,s,BusFinal.log
+BusFinal,2,rise_sda_h_2,136.745942144,ns,SDA at ESP32 30–70% rise time on edge 2,60 pF per side,1.36745942144e-07,s,BusFinal.log
+BusFinal,2,fall_sda_h_2,23.1692935441,ns,SDA at ESP32 70–30% fall time on edge 2,60 pF per side,2.31692935441e-08,s,BusFinal.log
+BusFinal,2,rise_scl_l_1,129.228096498,ns,SCL at IMU 30–70% rise time on edge 1,60 pF per side,1.29228096498e-07,s,BusFinal.log
+BusFinal,2,fall_scl_l_1,19.4956645685,ns,SCL at IMU 70–30% fall time on edge 1,60 pF per side,1.94956645685e-08,s,BusFinal.log
+BusFinal,2,rise_scl_h_1,136.738093782,ns,SCL at ESP32 30–70% rise time on edge 1,60 pF per side,1.36738093782e-07,s,BusFinal.log
+BusFinal,2,fall_scl_h_1,16.5444485662,ns,SCL at ESP32 70–30% fall time on edge 1,60 pF per side,1.65444485662e-08,s,BusFinal.log
+BusFinal,2,rise_int_h_1,1371.77572726,ns,INT at ESP32 30–70% rise time on edge 1,60 pF per side,1.37177572726e-06,s,BusFinal.log
+BusFinal,2,low_sda_l,0.100719243288,V,SDA at IMU maximum steady low voltage,60 pF per side,0.100719243288,V,BusFinal.log
+BusFinal,2,low_sda_h,0.27606844902,V,SDA at ESP32 maximum steady low voltage,60 pF per side,0.27606844902,V,BusFinal.log
+BusFinal,2,low_scl_l,0.100719243288,V,SCL at IMU maximum steady low voltage,60 pF per side,0.100719243288,V,BusFinal.log
+BusFinal,2,low_int_h,0.0743654817343,V,INT at ESP32 maximum steady low voltage,60 pF per side,0.0743654817343,V,BusFinal.log
+BusFinal,2,low_int_l,0.0742704644799,V,INT at IMU maximum steady low voltage,60 pF per side,0.0742704644799,V,BusFinal.log
+BusFinal,2,sda_current,2.06769467331,mA,Maximum steady SDA sink current at IMU,60 pF per side,0.00206769467331,A,BusFinal.log
+BusFinal,2,irq_current,0.225062001846,mA,Maximum steady interrupt sink current at IMU,60 pF per side,0.000225062001846,A,BusFinal.log
+BusFinal,2,irq_high,3.29856038094,V,Interrupt high at ESP32 at 64 µs,60 pF per side,3.29856038094,V,BusFinal.log
+BusFinal,2,scl_high,1.7999997139,V,SCL high at IMU at 12 µs,60 pF per side,1.7999997139,V,BusFinal.log
+BusFinal,2,sda_high,3.29999995232,V,SDA high at ESP32 at 20 µs,60 pF per side,3.29999995232,V,BusFinal.log
+BusFinal,3,rise_sda_l_1,186.058752647,ns,SDA at IMU 30–70% rise time on edge 1,100 pF per side,1.86058752647e-07,s,BusFinal.log
+BusFinal,3,fall_sda_l_1,21.9336387401,ns,SDA at IMU 70–30% fall time on edge 1,100 pF per side,2.19336387401e-08,s,BusFinal.log
+BusFinal,3,rise_sda_l_2,187.301540896,ns,SDA at IMU 30–70% rise time on edge 2,100 pF per side,1.87301540896e-07,s,BusFinal.log
+BusFinal,3,fall_sda_l_2,99.5820787501,ns,SDA at IMU 70–30% fall time on edge 2,100 pF per side,9.95820787501e-08,s,BusFinal.log
+BusFinal,3,rise_sda_h_1,211.983916827,ns,SDA at ESP32 30–70% rise time on edge 1,100 pF per side,2.11983916827e-07,s,BusFinal.log
+BusFinal,3,fall_sda_h_1,20.1406216606,ns,SDA at ESP32 70–30% fall time on edge 1,100 pF per side,2.01406216606e-08,s,BusFinal.log
+BusFinal,3,rise_sda_h_2,211.992111818,ns,SDA at ESP32 30–70% rise time on edge 2,100 pF per side,2.11992111818e-07,s,BusFinal.log
+BusFinal,3,fall_sda_h_2,29.1694512646,ns,SDA at ESP32 70–30% fall time on edge 2,100 pF per side,2.91694512646e-08,s,BusFinal.log
+BusFinal,3,rise_scl_l_1,186.058716102,ns,SCL at IMU 30–70% rise time on edge 1,100 pF per side,1.86058716102e-07,s,BusFinal.log
+BusFinal,3,fall_scl_l_1,21.9389564606,ns,SCL at IMU 70–30% fall time on edge 1,100 pF per side,2.19389564606e-08,s,BusFinal.log
+BusFinal,3,rise_scl_h_1,211.983948638,ns,SCL at ESP32 30–70% rise time on edge 1,100 pF per side,2.11983948638e-07,s,BusFinal.log
+BusFinal,3,fall_scl_h_1,20.0489941613,ns,SCL at ESP32 70–30% fall time on edge 1,100 pF per side,2.00489941613e-08,s,BusFinal.log
+BusFinal,3,rise_int_h_1,2125.6832974,ns,INT at ESP32 30–70% rise time on edge 1,100 pF per side,2.1256832974e-06,s,BusFinal.log
+BusFinal,3,low_sda_l,0.100719243288,V,SDA at IMU maximum steady low voltage,100 pF per side,0.100719243288,V,BusFinal.log
+BusFinal,3,low_sda_h,0.27606844902,V,SDA at ESP32 maximum steady low voltage,100 pF per side,0.27606844902,V,BusFinal.log
+BusFinal,3,low_scl_l,0.100719243288,V,SCL at IMU maximum steady low voltage,100 pF per side,0.100719243288,V,BusFinal.log
+BusFinal,3,low_int_h,0.0743654817343,V,INT at ESP32 maximum steady low voltage,100 pF per side,0.0743654817343,V,BusFinal.log
+BusFinal,3,low_int_l,0.0742704644799,V,INT at IMU maximum steady low voltage,100 pF per side,0.0742704644799,V,BusFinal.log
+BusFinal,3,sda_current,2.06769467331,mA,Maximum steady SDA sink current at IMU,100 pF per side,0.00206769467331,A,BusFinal.log
+BusFinal,3,irq_current,0.225062001846,mA,Maximum steady interrupt sink current at IMU,100 pF per side,0.000225062001846,A,BusFinal.log
+BusFinal,3,irq_high,3.26866984367,V,Interrupt high at ESP32 at 64 µs,100 pF per side,3.26866984367,V,BusFinal.log
+BusFinal,3,scl_high,1.79998996599,V,SCL high at IMU at 12 µs,100 pF per side,1.79998996599,V,BusFinal.log
+BusFinal,3,sda_high,3.30000114441,V,SDA high at ESP32 at 20 µs,100 pF per side,3.30000114441,V,BusFinal.log
+BusFinal,4,rise_sda_l_1,240.777887051,ns,SDA at IMU 30–70% rise time on edge 1,"100 pF per side, 1.0 V threshold",2.40777887051e-07,s,BusFinal.log
+BusFinal,4,fall_sda_l_1,19.9786289183,ns,SDA at IMU 70–30% fall time on edge 1,"100 pF per side, 1.0 V threshold",1.99786289183e-08,s,BusFinal.log
+BusFinal,4,rise_sda_l_2,241.838067849,ns,SDA at IMU 30–70% rise time on edge 2,"100 pF per side, 1.0 V threshold",2.41838067849e-07,s,BusFinal.log
+BusFinal,4,fall_sda_l_2,118.814030756,ns,SDA at IMU 70–30% fall time on edge 2,"100 pF per side, 1.0 V threshold",1.18814030756e-07,s,BusFinal.log
+BusFinal,4,rise_sda_h_1,209.19663434,ns,SDA at ESP32 30–70% rise time on edge 1,"100 pF per side, 1.0 V threshold",2.0919663434e-07,s,BusFinal.log
+BusFinal,4,fall_sda_h_1,19.2529993574,ns,SDA at ESP32 70–30% fall time on edge 1,"100 pF per side, 1.0 V threshold",1.92529993574e-08,s,BusFinal.log
+BusFinal,4,rise_sda_h_2,209.194797258,ns,SDA at ESP32 30–70% rise time on edge 2,"100 pF per side, 1.0 V threshold",2.09194797258e-07,s,BusFinal.log
+BusFinal,4,fall_sda_h_2,36.4367977298,ns,SDA at ESP32 70–30% fall time on edge 2,"100 pF per side, 1.0 V threshold",3.64367977298e-08,s,BusFinal.log
+BusFinal,4,rise_scl_l_1,240.777832879,ns,SCL at IMU 30–70% rise time on edge 1,"100 pF per side, 1.0 V threshold",2.40777832879e-07,s,BusFinal.log
+BusFinal,4,fall_scl_l_1,19.9904511676,ns,SCL at IMU 70–30% fall time on edge 1,"100 pF per side, 1.0 V threshold",1.99904511676e-08,s,BusFinal.log
+BusFinal,4,rise_scl_h_1,209.196656855,ns,SCL at ESP32 30–70% rise time on edge 1,"100 pF per side, 1.0 V threshold",2.09196656855e-07,s,BusFinal.log
+BusFinal,4,fall_scl_h_1,19.2324324576,ns,SCL at ESP32 70–30% fall time on edge 1,"100 pF per side, 1.0 V threshold",1.92324324576e-08,s,BusFinal.log
+BusFinal,4,rise_int_h_1,2092.35197865,ns,INT at ESP32 30–70% rise time on edge 1,"100 pF per side, 1.0 V threshold",2.09235197865e-06,s,BusFinal.log
+BusFinal,4,low_sda_l,0.0969173386693,V,SDA at IMU maximum steady low voltage,"100 pF per side, 1.0 V threshold",0.0969173386693,V,BusFinal.log
+BusFinal,4,low_sda_h,0.26583391428,V,SDA at ESP32 maximum steady low voltage,"100 pF per side, 1.0 V threshold",0.26583391428,V,BusFinal.log
+BusFinal,4,low_scl_l,0.0969173386693,V,SCL at IMU maximum steady low voltage,"100 pF per side, 1.0 V threshold",0.0969173386693,V,BusFinal.log
+BusFinal,4,low_int_h,0.0714566931129,V,INT at ESP32 maximum steady low voltage,"100 pF per side, 1.0 V threshold",0.0714566931129,V,BusFinal.log
+BusFinal,4,low_int_l,0.0713347792625,V,INT at IMU maximum steady low voltage,"100 pF per side, 1.0 V threshold",0.0713347792625,V,BusFinal.log
+BusFinal,4,sda_current,1.98733177967,mA,Maximum steady SDA sink current at IMU,"100 pF per side, 1.0 V threshold",0.00198733177967,A,BusFinal.log
+BusFinal,4,irq_current,0.216166008613,mA,Maximum steady interrupt sink current at IMU,"100 pF per side, 1.0 V threshold",0.000216166008613,A,BusFinal.log
+BusFinal,4,irq_high,3.17186403275,V,Interrupt high at ESP32 at 64 µs,"100 pF per side, 1.0 V threshold",3.17186403275,V,BusFinal.log
+BusFinal,4,scl_high,1.74598510432,V,SCL high at IMU at 12 µs,"100 pF per side, 1.0 V threshold",1.74598510432,V,BusFinal.log
+BusFinal,4,sda_high,3.20000171661,V,SDA high at ESP32 at 20 µs,"100 pF per side, 1.0 V threshold",3.20000171661,V,BusFinal.log
+BusFinal,5,rise_sda_l_1,129.388516274,ns,SDA at IMU 30–70% rise time on edge 1,"100 pF per side, 0.5 V threshold",1.29388516274e-07,s,BusFinal.log
+BusFinal,5,fall_sda_l_1,25.2743816217,ns,SDA at IMU 70–30% fall time on edge 1,"100 pF per side, 0.5 V threshold",2.52743816217e-08,s,BusFinal.log
+BusFinal,5,rise_sda_l_2,130.491820669,ns,SDA at IMU 30–70% rise time on edge 2,"100 pF per side, 0.5 V threshold",1.30491820669e-07,s,BusFinal.log
+BusFinal,5,fall_sda_l_2,89.0527762317,ns,SDA at IMU 70–30% fall time on edge 2,"100 pF per side, 0.5 V threshold",8.90527762317e-08,s,BusFinal.log
+BusFinal,5,rise_sda_h_1,239.90775887,ns,SDA at ESP32 30–70% rise time on edge 1,"100 pF per side, 0.5 V threshold",2.3990775887e-07,s,BusFinal.log
+BusFinal,5,fall_sda_h_1,30.9509662333,ns,SDA at ESP32 70–30% fall time on edge 1,"100 pF per side, 0.5 V threshold",3.09509662333e-08,s,BusFinal.log
+BusFinal,5,rise_sda_h_2,239.908795024,ns,SDA at ESP32 30–70% rise time on edge 2,"100 pF per side, 0.5 V threshold",2.39908795024e-07,s,BusFinal.log
+BusFinal,5,fall_sda_h_2,33.5457073016,ns,SDA at ESP32 70–30% fall time on edge 2,"100 pF per side, 0.5 V threshold",3.35457073016e-08,s,BusFinal.log
+BusFinal,5,rise_scl_l_1,129.3885055,ns,SCL at IMU 30–70% rise time on edge 1,"100 pF per side, 0.5 V threshold",1.293885055e-07,s,BusFinal.log
+BusFinal,5,fall_scl_l_1,25.2924982664,ns,SCL at IMU 70–30% fall time on edge 1,"100 pF per side, 0.5 V threshold",2.52924982664e-08,s,BusFinal.log
+BusFinal,5,rise_scl_h_1,239.907782965,ns,SCL at ESP32 30–70% rise time on edge 1,"100 pF per side, 0.5 V threshold",2.39907782965e-07,s,BusFinal.log
+BusFinal,5,fall_scl_h_1,30.9468599967,ns,SCL at ESP32 70–30% fall time on edge 1,"100 pF per side, 0.5 V threshold",3.09468599967e-08,s,BusFinal.log
+BusFinal,5,rise_int_h_1,2408.89539706,ns,INT at ESP32 30–70% rise time on edge 1,"100 pF per side, 0.5 V threshold",2.40889539706e-06,s,BusFinal.log
+BusFinal,5,low_sda_l,0.102679818869,V,SDA at IMU maximum steady low voltage,"100 pF per side, 0.5 V threshold",0.102679818869,V,BusFinal.log
+BusFinal,5,low_sda_h,0.281663119793,V,SDA at ESP32 maximum steady low voltage,"100 pF per side, 0.5 V threshold",0.281663119793,V,BusFinal.log
+BusFinal,5,low_scl_l,0.102679818869,V,SCL at IMU maximum steady low voltage,"100 pF per side, 0.5 V threshold",0.102679818869,V,BusFinal.log
+BusFinal,5,low_int_h,0.0758573710918,V,INT at ESP32 maximum steady low voltage,"100 pF per side, 0.5 V threshold",0.0758573710918,V,BusFinal.log
+BusFinal,5,low_int_l,0.0757776945829,V,INT at IMU maximum steady low voltage,"100 pF per side, 0.5 V threshold",0.0757776945829,V,BusFinal.log
+BusFinal,5,sda_current,2.11139558814,mA,Maximum steady SDA sink current at IMU,"100 pF per side, 0.5 V threshold",0.00211139558814,A,BusFinal.log
+BusFinal,5,irq_current,0.229629382375,mA,Maximum steady interrupt sink current at IMU,"100 pF per side, 0.5 V threshold",0.000229629382375,A,BusFinal.log
+BusFinal,5,irq_high,3.36087679863,V,Interrupt high at ESP32 at 64 µs,"100 pF per side, 0.5 V threshold",3.36087679863,V,BusFinal.log
+BusFinal,5,scl_high,1.85399389267,V,SCL high at IMU at 12 µs,"100 pF per side, 0.5 V threshold",1.85399389267,V,BusFinal.log
+BusFinal,5,sda_high,3.40000033379,V,SDA high at ESP32 at 20 µs,"100 pF per side, 0.5 V threshold",3.40000033379,V,BusFinal.log
+BusFinal,6,rise_sda_l_1,54.2594638661,ns,SDA at IMU 30–70% rise time on edge 1,"25 pF per side, maximum sink current case",5.42594638661e-08,s,BusFinal.log
+BusFinal,6,fall_sda_l_1,19.1370392886,ns,SDA at IMU 70–30% fall time on edge 1,"25 pF per side, maximum sink current case",1.91370392886e-08,s,BusFinal.log
+BusFinal,6,rise_sda_l_2,66.7296900576,ns,SDA at IMU 30–70% rise time on edge 2,"25 pF per side, maximum sink current case",6.67296900576e-08,s,BusFinal.log
+BusFinal,6,fall_sda_l_2,55.1322653143,ns,SDA at IMU 70–30% fall time on edge 2,"25 pF per side, maximum sink current case",5.51322653143e-08,s,BusFinal.log
+BusFinal,6,rise_sda_h_1,84.2296327147,ns,SDA at ESP32 30–70% rise time on edge 1,"25 pF per side, maximum sink current case",8.42296327147e-08,s,BusFinal.log
+BusFinal,6,fall_sda_h_1,21.108968923,ns,SDA at ESP32 70–30% fall time on edge 1,"25 pF per side, maximum sink current case",2.1108968923e-08,s,BusFinal.log
+BusFinal,6,rise_sda_h_2,84.22041065,ns,SDA at ESP32 30–70% rise time on edge 2,"25 pF per side, maximum sink current case",8.422041065e-08,s,BusFinal.log
+BusFinal,6,fall_sda_h_2,21.5795037904,ns,SDA at ESP32 70–30% fall time on edge 2,"25 pF per side, maximum sink current case",2.15795037904e-08,s,BusFinal.log
+BusFinal,6,rise_scl_l_1,54.2596014329,ns,SCL at IMU 30–70% rise time on edge 1,"25 pF per side, maximum sink current case",5.42596014329e-08,s,BusFinal.log
+BusFinal,6,fall_scl_l_1,19.1417196075,ns,SCL at IMU 70–30% fall time on edge 1,"25 pF per side, maximum sink current case",1.91417196075e-08,s,BusFinal.log
+BusFinal,6,rise_scl_h_1,84.2296456136,ns,SCL at ESP32 30–70% rise time on edge 1,"25 pF per side, maximum sink current case",8.42296456136e-08,s,BusFinal.log
+BusFinal,6,fall_scl_h_1,21.1028858491,ns,SCL at ESP32 70–30% fall time on edge 1,"25 pF per side, maximum sink current case",2.11028858491e-08,s,BusFinal.log
+BusFinal,6,rise_int_h_1,848.030747058,ns,INT at ESP32 30–70% rise time on edge 1,"25 pF per side, maximum sink current case",8.48030747058e-07,s,BusFinal.log
+BusFinal,6,low_sda_l,0.104671999812,V,SDA at IMU maximum steady low voltage,"25 pF per side, maximum sink current case",0.104671999812,V,BusFinal.log
+BusFinal,6,low_sda_h,0.286736428738,V,SDA at ESP32 maximum steady low voltage,"25 pF per side, maximum sink current case",0.286736428738,V,BusFinal.log
+BusFinal,6,low_scl_l,0.104671999812,V,SCL at IMU maximum steady low voltage,"25 pF per side, maximum sink current case",0.104671999812,V,BusFinal.log
+BusFinal,6,low_int_h,0.0773448199034,V,INT at ESP32 maximum steady low voltage,"25 pF per side, maximum sink current case",0.0773448199034,V,BusFinal.log
+BusFinal,6,low_int_l,0.0772635117173,V,INT at IMU maximum steady low voltage,"25 pF per side, maximum sink current case",0.0772635117173,V,BusFinal.log
+BusFinal,6,sda_current,2.14940006845,mA,Maximum steady SDA sink current at IMU,"25 pF per side, maximum sink current case",0.00214940006845,A,BusFinal.log
+BusFinal,6,irq_current,0.23413184681,mA,Maximum steady interrupt sink current at IMU,"25 pF per side, maximum sink current case",0.00023413184681,A,BusFinal.log
+BusFinal,6,irq_high,3.40010142326,V,Interrupt high at ESP32 at 64 µs,"25 pF per side, maximum sink current case",3.40010142326,V,BusFinal.log
+BusFinal,6,scl_high,1.85399997234,V,SCL high at IMU at 12 µs,"25 pF per side, maximum sink current case",1.85399997234,V,BusFinal.log
+BusFinal,6,sda_high,3.40000009537,V,SDA high at ESP32 at 20 µs,"25 pF per side, maximum sink current case",3.40000009537,V,BusFinal.log
+CheckSupply,1,min33,3.29092097282,V,Minimum 3.3 V rail from 14 ms onward,5 V nominal,3.29092097282,V,CheckSupply.log
+CheckSupply,1,max33,3.33052158356,V,Maximum 3.3 V rail including startup,5 V nominal,3.33052158356,V,CheckSupply.log
+CheckSupply,1,min18,1.8118237257,V,Minimum 1.8 V rail from 14 ms onward,5 V nominal,1.8118237257,V,CheckSupply.log
+CheckSupply,1,max18,1.81759619713,V,Maximum 1.8 V rail including startup,5 V nominal,1.81759619713,V,CheckSupply.log
+CheckSupply,1,start33,7.58176701931,ms,Time for 3.3 V rail to reach 3.1 V,5 V nominal,0.00758176701931,s,CheckSupply.log
+CheckSupply,1,start18,6.30724576691,ms,Time for 1.8 V rail to reach 1.71 V,5 V nominal,0.00630724576691,s,CheckSupply.log
+CheckSupply,1,en06,359.436095259,ms,Time for EN to reach 0.6 V,5 V nominal,0.359436095259,s,CheckSupply.log
+CheckSupply,1,en75,371.18716286,ms,Time for EN to reach 2.475 V,5 V nominal,0.37118716286,s,CheckSupply.log
+CheckSupply,1,release_margin,351.854328239,ms,Time from 3.1 V supply crossing to 0.6 V on EN,5 V nominal,0.351854328239,s,CheckSupply.log
+CheckSupply,1,ramp18,0.510682414129,ms,1.8 V rail rise from 0.18 V to 1.62 V,5 V nominal,0.000510682414129,s,CheckSupply.log
+CheckSupply,1,peak_in,790.672838688,mA,Maximum current drawn from source,5 V nominal,0.790672838688,A,CheckSupply.log
+CheckSupply,1,switch_start,462.774902582,mA,Peak switch current from 1 to 14 ms,5 V nominal,0.462774902582,A,CheckSupply.log
+CheckSupply,1,vbus_min,4.88139915466,V,Lowest VBUS from 14 ms onward,5 V nominal,4.88139915466,V,CheckSupply.log
+CheckSupply,1,rail33_loaded,3.31078627308,V,Mean 3.3 V rail from 762 to 763 ms,5 V nominal,3.31078627308,V,CheckSupply.log
+CheckSupply,1,rail18_loaded,1.81196405811,V,Mean 1.8 V rail from 762 to 763 ms,5 V nominal,1.81196405811,V,CheckSupply.log
+CheckSupply,1,p6_proxy,0.862483108215,W,Estimated U6 dissipation averaged from 762 to 763 ms,5 V nominal,0.862483108215,W,CheckSupply.log
+CheckSupply,1,adc1,2.0910243988,V,7 kΩ flex input at 763 ms,5 V nominal,2.0910243988,V,CheckSupply.log
+CheckSupply,1,adc6,0.245250214432,V,150 kΩ flex input at 763 ms,5 V nominal,0.245250214432,V,CheckSupply.log
+CheckSupply,1,high_before_load,3.31232738495,V,EN at 755 ms before pulse,5 V nominal,3.31232738495,V,CheckSupply.log
+CheckSupply,1,release_delay,363.605395841,ms,Time from 3.1 V supply crossing to 2.475 V on EN,5 V nominal,0.363605395841,s,CheckSupply.log
+CheckSupply,2,min33,3.28347945213,V,Minimum 3.3 V rail from 14 ms onward,"4.75 V, 50% bulk capacitance",3.28347945213,V,CheckSupply.log
+CheckSupply,2,max33,3.33767867088,V,Maximum 3.3 V rail including startup,"4.75 V, 50% bulk capacitance",3.33767867088,V,CheckSupply.log
+CheckSupply,2,min18,1.81164455414,V,Minimum 1.8 V rail from 14 ms onward,"4.75 V, 50% bulk capacitance",1.81164455414,V,CheckSupply.log
+CheckSupply,2,max18,1.81473195553,V,Maximum 1.8 V rail including startup,"4.75 V, 50% bulk capacitance",1.81473195553,V,CheckSupply.log
+CheckSupply,2,start33,7.57423742894,ms,Time for 3.3 V rail to reach 3.1 V,"4.75 V, 50% bulk capacitance",0.00757423742894,s,CheckSupply.log
+CheckSupply,2,start18,6.29969065914,ms,Time for 1.8 V rail to reach 1.71 V,"4.75 V, 50% bulk capacitance",0.00629969065914,s,CheckSupply.log
+CheckSupply,2,en06,159.145183573,ms,Time for EN to reach 0.6 V,"4.75 V, 50% bulk capacitance",0.159145183573,s,CheckSupply.log
+CheckSupply,2,en75,169.61638135,ms,Time for EN to reach 2.475 V,"4.75 V, 50% bulk capacitance",0.16961638135,s,CheckSupply.log
+CheckSupply,2,release_margin,151.570946144,ms,Time from 3.1 V supply crossing to 0.6 V on EN,"4.75 V, 50% bulk capacitance",0.151570946144,s,CheckSupply.log
+CheckSupply,2,ramp18,0.571676905888,ms,1.8 V rail rise from 0.18 V to 1.62 V,"4.75 V, 50% bulk capacitance",0.000571676905888,s,CheckSupply.log
+CheckSupply,2,peak_in,734.328269958,mA,Maximum current drawn from source,"4.75 V, 50% bulk capacitance",0.734328269958,A,CheckSupply.log
+CheckSupply,2,switch_start,272.651463747,mA,Peak switch current from 1 to 14 ms,"4.75 V, 50% bulk capacitance",0.272651463747,A,CheckSupply.log
+CheckSupply,2,vbus_min,4.49298524857,V,Lowest VBUS from 14 ms onward,"4.75 V, 50% bulk capacitance",4.49298524857,V,CheckSupply.log
+CheckSupply,2,rail33_loaded,3.3109513602,V,Mean 3.3 V rail from 762 to 763 ms,"4.75 V, 50% bulk capacitance",3.3109513602,V,CheckSupply.log
+CheckSupply,2,rail18_loaded,1.81196409125,V,Mean 1.8 V rail from 762 to 763 ms,"4.75 V, 50% bulk capacitance",1.81196409125,V,CheckSupply.log
+CheckSupply,2,p6_proxy,0.649695910163,W,Estimated U6 dissipation averaged from 762 to 763 ms,"4.75 V, 50% bulk capacitance",0.649695910163,W,CheckSupply.log
+CheckSupply,2,adc1,2.09112882614,V,7 kΩ flex input at 763 ms,"4.75 V, 50% bulk capacitance",2.09112882614,V,CheckSupply.log
+CheckSupply,2,adc6,0.245261684658,V,150 kΩ flex input at 763 ms,"4.75 V, 50% bulk capacitance",0.245261684658,V,CheckSupply.log
+CheckSupply,2,high_before_load,3.31239032745,V,EN at 755 ms before pulse,"4.75 V, 50% bulk capacitance",3.31239032745,V,CheckSupply.log
+CheckSupply,2,release_delay,162.042143921,ms,Time from 3.1 V supply crossing to 2.475 V on EN,"4.75 V, 50% bulk capacitance",0.162042143921,s,CheckSupply.log
+CheckSupply,3,min33,3.29268503189,V,Minimum 3.3 V rail from 14 ms onward,"5.25 V, low feed resistance",3.29268503189,V,CheckSupply.log
+CheckSupply,3,max33,3.32881689072,V,Maximum 3.3 V rail including startup,"5.25 V, low feed resistance",3.32881689072,V,CheckSupply.log
+CheckSupply,3,min18,1.8118519783,V,Minimum 1.8 V rail from 14 ms onward,"5.25 V, low feed resistance",1.8118519783,V,CheckSupply.log
+CheckSupply,3,max18,1.81861126423,V,Maximum 1.8 V rail including startup,"5.25 V, low feed resistance",1.81861126423,V,CheckSupply.log
+CheckSupply,3,start33,7.58575366484,ms,Time for 3.3 V rail to reach 3.1 V,"5.25 V, low feed resistance",0.00758575366484,s,CheckSupply.log
+CheckSupply,3,start18,6.31308514819,ms,Time for 1.8 V rail to reach 1.71 V,"5.25 V, low feed resistance",0.00631308514819,s,CheckSupply.log
+CheckSupply,3,en06,709.738036035,ms,Time for EN to reach 0.6 V,"5.25 V, low feed resistance",0.709738036035,s,CheckSupply.log
+CheckSupply,3,en75,722.793968307,ms,Time for EN to reach 2.475 V,"5.25 V, low feed resistance",0.722793968307,s,CheckSupply.log
+CheckSupply,3,release_margin,702.15228237,ms,Time from 3.1 V supply crossing to 0.6 V on EN,"5.25 V, low feed resistance",0.70215228237,s,CheckSupply.log
+CheckSupply,3,ramp18,0.492609155701,ms,1.8 V rail rise from 0.18 V to 1.62 V,"5.25 V, low feed resistance",0.000492609155701,s,CheckSupply.log
+CheckSupply,3,peak_in,825.714826584,mA,Maximum current drawn from source,"5.25 V, low feed resistance",0.825714826584,A,CheckSupply.log
+CheckSupply,3,switch_start,523.076295853,mA,Peak switch current from 1 to 14 ms,"5.25 V, low feed resistance",0.523076295853,A,CheckSupply.log
+CheckSupply,3,vbus_min,5.1839427948,V,Lowest VBUS from 14 ms onward,"5.25 V, low feed resistance",5.1839427948,V,CheckSupply.log
+CheckSupply,3,rail33_loaded,3.31070690875,V,Mean 3.3 V rail from 762 to 763 ms,"5.25 V, low feed resistance",3.31070690875,V,CheckSupply.log
+CheckSupply,3,rail18_loaded,1.81196404853,V,Mean 1.8 V rail from 762 to 763 ms,"5.25 V, low feed resistance",1.81196404853,V,CheckSupply.log
+CheckSupply,3,p6_proxy,1.0218875854,W,Estimated U6 dissipation averaged from 762 to 763 ms,"5.25 V, low feed resistance",1.0218875854,W,CheckSupply.log
+CheckSupply,3,adc1,2.0909743309,V,7 kΩ flex input at 763 ms,"5.25 V, low feed resistance",2.0909743309,V,CheckSupply.log
+CheckSupply,3,adc6,0.24524455309,V,150 kΩ flex input at 763 ms,"5.25 V, low feed resistance",0.24524455309,V,CheckSupply.log
+CheckSupply,3,high_before_load,3.26615993373,V,EN at 755 ms before pulse,"5.25 V, low feed resistance",3.26615993373,V,CheckSupply.log
+CheckSupply,3,release_delay,715.208214643,ms,Time from 3.1 V supply crossing to 2.475 V on EN,"5.25 V, low feed resistance",0.715208214643,s,CheckSupply.log
+CheckSupply,4,min33,3.29087352753,V,Minimum 3.3 V rail from 14 ms onward,"5 V, slower switch ramp",3.29087352753,V,CheckSupply.log
+CheckSupply,4,max33,3.33065867424,V,Maximum 3.3 V rail including startup,"5 V, slower switch ramp",3.33065867424,V,CheckSupply.log
+CheckSupply,4,min18,1.81182312965,V,Minimum 1.8 V rail from 14 ms onward,"5 V, slower switch ramp",1.81182312965,V,CheckSupply.log
+CheckSupply,4,max18,1.81707918644,V,Maximum 1.8 V rail including startup,"5 V, slower switch ramp",1.81707918644,V,CheckSupply.log
+CheckSupply,4,start33,7.95696127311,ms,Time for 3.3 V rail to reach 3.1 V,"5 V, slower switch ramp",0.00795696127311,s,CheckSupply.log
+CheckSupply,4,start18,6.62045991611,ms,Time for 1.8 V rail to reach 1.71 V,"5 V, slower switch ramp",0.00662045991611,s,CheckSupply.log
+CheckSupply,4,en06,359.697713161,ms,Time for EN to reach 0.6 V,"5 V, slower switch ramp",0.359697713161,s,CheckSupply.log
+CheckSupply,4,en75,370.167909173,ms,Time for EN to reach 2.475 V,"5 V, slower switch ramp",0.370167909173,s,CheckSupply.log
+CheckSupply,4,release_margin,351.740751888,ms,Time from 3.1 V supply crossing to 0.6 V on EN,"5 V, slower switch ramp",0.351740751888,s,CheckSupply.log
+CheckSupply,4,ramp18,0.540175666231,ms,1.8 V rail rise from 0.18 V to 1.62 V,"5 V, slower switch ramp",0.000540175666231,s,CheckSupply.log
+CheckSupply,4,peak_in,736.726045609,mA,Maximum current drawn from source,"5 V, slower switch ramp",0.736726045609,A,CheckSupply.log
+CheckSupply,4,switch_start,436.34185195,mA,Peak switch current from 1 to 14 ms,"5 V, slower switch ramp",0.43634185195,A,CheckSupply.log
+CheckSupply,4,vbus_min,4.81581830978,V,Lowest VBUS from 14 ms onward,"5 V, slower switch ramp",4.81581830978,V,CheckSupply.log
+CheckSupply,4,rail33_loaded,3.31083940707,V,Mean 3.3 V rail from 762 to 763 ms,"5 V, slower switch ramp",3.31083940707,V,CheckSupply.log
+CheckSupply,4,rail18_loaded,1.81196408183,V,Mean 1.8 V rail from 762 to 763 ms,"5 V, slower switch ramp",1.81196408183,V,CheckSupply.log
+CheckSupply,4,p6_proxy,0.825878398222,W,Estimated U6 dissipation averaged from 762 to 763 ms,"5 V, slower switch ramp",0.825878398222,W,CheckSupply.log
+CheckSupply,4,adc1,2.09105801582,V,7 kΩ flex input at 763 ms,"5 V, slower switch ramp",2.09105801582,V,CheckSupply.log
+CheckSupply,4,adc6,0.245253781344,V,150 kΩ flex input at 763 ms,"5 V, slower switch ramp",0.245253781344,V,CheckSupply.log
+CheckSupply,4,high_before_load,3.31233048439,V,EN at 755 ms before pulse,"5 V, slower switch ramp",3.31233048439,V,CheckSupply.log
+CheckSupply,4,release_delay,362.2109479,ms,Time from 3.1 V supply crossing to 2.475 V on EN,"5 V, slower switch ramp",0.3622109479,s,CheckSupply.log
+CheckSupply,5,min33,3.28071165085,V,Minimum 3.3 V rail from 14 ms onward,"4.75 V, 40% bulk capacitance",3.28071165085,V,CheckSupply.log
+CheckSupply,5,max33,3.34008288383,V,Maximum 3.3 V rail including startup,"4.75 V, 40% bulk capacitance",3.34008288383,V,CheckSupply.log
+CheckSupply,5,min18,1.81155061722,V,Minimum 1.8 V rail from 14 ms onward,"4.75 V, 40% bulk capacitance",1.81155061722,V,CheckSupply.log
+CheckSupply,5,max18,1.81448185444,V,Maximum 1.8 V rail including startup,"4.75 V, 40% bulk capacitance",1.81448185444,V,CheckSupply.log
+CheckSupply,5,start33,7.19853503562,ms,Time for 3.3 V rail to reach 3.1 V,"4.75 V, 40% bulk capacitance",0.00719853503562,s,CheckSupply.log
+CheckSupply,5,start18,5.98704935018,ms,Time for 1.8 V rail to reach 1.71 V,"4.75 V, 40% bulk capacitance",0.00598704935018,s,CheckSupply.log
+CheckSupply,5,en06,158.979185047,ms,Time for EN to reach 0.6 V,"4.75 V, 40% bulk capacitance",0.158979185047,s,CheckSupply.log
+CheckSupply,5,en75,170.731340292,ms,Time for EN to reach 2.475 V,"4.75 V, 40% bulk capacitance",0.170731340292,s,CheckSupply.log
+CheckSupply,5,release_margin,151.780650011,ms,Time from 3.1 V supply crossing to 0.6 V on EN,"4.75 V, 40% bulk capacitance",0.151780650011,s,CheckSupply.log
+CheckSupply,5,ramp18,0.555568628373,ms,1.8 V rail rise from 0.18 V to 1.62 V,"4.75 V, 40% bulk capacitance",0.000555568628373,s,CheckSupply.log
+CheckSupply,5,peak_in,742.240965366,mA,Maximum current drawn from source,"4.75 V, 40% bulk capacitance",0.742240965366,A,CheckSupply.log
+CheckSupply,5,switch_start,241.968885064,mA,Peak switch current from 1 to 14 ms,"4.75 V, 40% bulk capacitance",0.241968885064,A,CheckSupply.log
+CheckSupply,5,vbus_min,4.49021577835,V,Lowest VBUS from 14 ms onward,"4.75 V, 40% bulk capacitance",4.49021577835,V,CheckSupply.log
+CheckSupply,5,rail33_loaded,3.31095134797,V,Mean 3.3 V rail from 762 to 763 ms,"4.75 V, 40% bulk capacitance",3.31095134797,V,CheckSupply.log
+CheckSupply,5,rail18_loaded,1.8119640918,V,Mean 1.8 V rail from 762 to 763 ms,"4.75 V, 40% bulk capacitance",1.8119640918,V,CheckSupply.log
+CheckSupply,5,p6_proxy,0.649696030436,W,Estimated U6 dissipation averaged from 762 to 763 ms,"4.75 V, 40% bulk capacitance",0.649696030436,W,CheckSupply.log
+CheckSupply,5,adc1,2.09112882614,V,7 kΩ flex input at 763 ms,"4.75 V, 40% bulk capacitance",2.09112882614,V,CheckSupply.log
+CheckSupply,5,adc6,0.245261693651,V,150 kΩ flex input at 763 ms,"4.75 V, 40% bulk capacitance",0.245261693651,V,CheckSupply.log
+CheckSupply,5,high_before_load,3.31239032745,V,EN at 755 ms before pulse,"4.75 V, 40% bulk capacitance",3.31239032745,V,CheckSupply.log
+CheckSupply,5,release_delay,163.532805256,ms,Time from 3.1 V supply crossing to 2.475 V on EN,"4.75 V, 40% bulk capacitance",0.163532805256,s,CheckSupply.log
+CheckReset,1,passive_min,3.04982304573,V,Minimum EN voltage with RC only during dip test,2.7 V for 5 ms,3.04982304573,V,CheckReset.log
+CheckReset,1,reset_low,0.0407407395542,V,Highest supervised EN from 6.9 to 64 ms,2.7 V for 5 ms,0.0407407395542,V,CheckReset.log
+CheckReset,1,t_reset,6.06626406321,ms,Time from simulation start to EN falling through 0.6 V,2.7 V for 5 ms,0.00606626406321,s,CheckReset.log
+CheckReset,1,t_rise,374.558760614,ms,Time from simulation start to EN rising through 2.475 V,2.7 V for 5 ms,0.374558760614,s,CheckReset.log
+CheckReset,1,hold_time,363.558760614,ms,Delay from supply recovery to EN reaching 2.475 V,2.7 V for 5 ms,0.363558760614,s,CheckReset.log
+CheckReset,1,en_end,3.29999995232,V,EN at 798 ms,2.7 V for 5 ms,3.29999995232,V,CheckReset.log
+CheckReset,2,passive_min,3.18126106262,V,Minimum EN voltage with RC only during dip test,2.8 V for 2 ms,3.18126106262,V,CheckReset.log
+CheckReset,2,reset_low,0.0407407395542,V,Highest supervised EN from 6.9 to 64 ms,2.8 V for 2 ms,0.0407407395542,V,CheckReset.log
+CheckReset,2,t_reset,6.09227585659,ms,Time from simulation start to EN falling through 0.6 V,2.8 V for 2 ms,0.00609227585659,s,CheckReset.log
+CheckReset,2,t_rise,170.083107685,ms,Time from simulation start to EN rising through 2.475 V,2.8 V for 2 ms,0.170083107685,s,CheckReset.log
+CheckReset,2,hold_time,162.083107685,ms,Delay from supply recovery to EN reaching 2.475 V,2.8 V for 2 ms,0.162083107685,s,CheckReset.log
+CheckReset,2,en_end,3.29999995232,V,EN at 798 ms,2.8 V for 2 ms,3.29999995232,V,CheckReset.log
+CheckReset,3,passive_min,3.11236381531,V,Minimum EN voltage with RC only during dip test,2.6 V for 3 ms,3.11236381531,V,CheckReset.log
+CheckReset,3,reset_low,0.0407407395542,V,Highest supervised EN from 6.9 to 64 ms,2.6 V for 3 ms,0.0407407395542,V,CheckReset.log
+CheckReset,3,t_reset,6.06966069851,ms,Time from simulation start to EN falling through 0.6 V,2.6 V for 3 ms,0.00606966069851,s,CheckReset.log
+CheckReset,3,t_rise,724.012636667,ms,Time from simulation start to EN rising through 2.475 V,2.6 V for 3 ms,0.724012636667,s,CheckReset.log
+CheckReset,3,hold_time,715.012636667,ms,Delay from supply recovery to EN reaching 2.475 V,2.6 V for 3 ms,0.715012636667,s,CheckReset.log
+CheckReset,3,en_end,3.29901060382,V,EN at 798 ms,2.6 V for 3 ms,3.29901060382,V,CheckReset.log
+CheckReset,4,passive_min,3.02696490288,V,Minimum EN voltage with RC only during dip test,2.9 V for 10 ms,3.02696490288,V,CheckReset.log
+CheckReset,4,reset_low,0.0407407395542,V,Highest supervised EN from 6.9 to 64 ms,2.9 V for 10 ms,0.0407407395542,V,CheckReset.log
+CheckReset,4,t_reset,5.98453600194,ms,Time from simulation start to EN falling through 0.6 V,2.9 V for 10 ms,0.00598453600194,s,CheckReset.log
+CheckReset,4,t_rise,378.184880461,ms,Time from simulation start to EN rising through 2.475 V,2.9 V for 10 ms,0.378184880461,s,CheckReset.log
+CheckReset,4,hold_time,362.184880461,ms,Delay from supply recovery to EN reaching 2.475 V,2.9 V for 10 ms,0.362184880461,s,CheckReset.log
+CheckReset,4,en_end,3.29999995232,V,EN at 798 ms,2.9 V for 10 ms,3.29999995232,V,CheckReset.log
+CheckReset,5,passive_min,2.70622563362,V,Minimum EN voltage with RC only during dip test,2.7 V for 50 ms,2.70622563362,V,CheckReset.log
+CheckReset,5,reset_low,0.0407407395542,V,Highest supervised EN from 6.9 to 64 ms,2.7 V for 50 ms,0.0407407395542,V,CheckReset.log
+CheckReset,5,t_reset,6.21374752261,ms,Time from simulation start to EN falling through 0.6 V,2.7 V for 50 ms,0.00621374752261,s,CheckReset.log
+CheckReset,5,t_rise,220.872636666,ms,Time from simulation start to EN rising through 2.475 V,2.7 V for 50 ms,0.220872636666,s,CheckReset.log
+CheckReset,5,hold_time,164.872636666,ms,Delay from supply recovery to EN reaching 2.475 V,2.7 V for 50 ms,0.164872636666,s,CheckReset.log
+CheckReset,5,en_end,3.29999995232,V,EN at 798 ms,2.7 V for 50 ms,3.29999995232,V,CheckReset.log
+Sensors,1,flat1,2.08421063423,V,Thumb ADC input 7 kΩ at 10 ms,"Nominal, 3.3 V",2.08421063423,V,Sensors.log
+Sensors,1,bent1,0.24444489181,V,Thumb ADC input at 28 ms after change to 150 kΩ or fault,"Nominal, 3.3 V",0.24444489181,V,Sensors.log
+Sensors,1,settled1,0.245819087903,V,"Thumb ADC input at 19 ms, 8 ms after resistance change","Nominal, 3.3 V",0.245819087903,V,Sensors.log
+Sensors,1,flat2,2.08421063423,V,Index ADC input 7 kΩ at 10 ms,"Nominal, 3.3 V",2.08421063423,V,Sensors.log
+Sensors,1,bent2,0.24444489181,V,Index ADC input at 28 ms after change to 150 kΩ or fault,"Nominal, 3.3 V",0.24444489181,V,Sensors.log
+Sensors,1,settled2,0.245819087903,V,"Index ADC input at 19 ms, 8 ms after resistance change","Nominal, 3.3 V",0.245819087903,V,Sensors.log
+Sensors,1,flat3,2.08421063423,V,Middle ADC input 7 kΩ at 10 ms,"Nominal, 3.3 V",2.08421063423,V,Sensors.log
+Sensors,1,bent3,0.24444489181,V,Middle ADC input at 28 ms after change to 150 kΩ or fault,"Nominal, 3.3 V",0.24444489181,V,Sensors.log
+Sensors,1,settled3,0.245819087903,V,"Middle ADC input at 19 ms, 8 ms after resistance change","Nominal, 3.3 V",0.245819087903,V,Sensors.log
+Sensors,1,flat4,2.08421063423,V,Ring ADC input 7 kΩ at 10 ms,"Nominal, 3.3 V",2.08421063423,V,Sensors.log
+Sensors,1,bent4,0.24444489181,V,Ring ADC input at 28 ms after change to 150 kΩ or fault,"Nominal, 3.3 V",0.24444489181,V,Sensors.log
+Sensors,1,settled4,0.245819087903,V,"Ring ADC input at 19 ms, 8 ms after resistance change","Nominal, 3.3 V",0.245819087903,V,Sensors.log
+Sensors,1,flat5,2.08421063423,V,Pinky ADC input 7 kΩ at 10 ms,"Nominal, 3.3 V",2.08421063423,V,Sensors.log
+Sensors,1,bent5,0.24444489181,V,Pinky ADC input at 28 ms after change to 150 kΩ or fault,"Nominal, 3.3 V",0.24444489181,V,Sensors.log
+Sensors,1,settled5,0.245819087903,V,"Pinky ADC input at 19 ms, 8 ms after resistance change","Nominal, 3.3 V",0.245819087903,V,Sensors.log
+Sensors,1,flat6,2.08421063423,V,Wrist ADC input 7 kΩ at 10 ms,"Nominal, 3.3 V",2.08421063423,V,Sensors.log
+Sensors,1,bent6,0.24444489181,V,Wrist ADC input at 28 ms after change to 150 kΩ or fault,"Nominal, 3.3 V",0.24444489181,V,Sensors.log
+Sensors,1,settled6,0.245819087903,V,"Wrist ADC input at 19 ms, 8 ms after resistance change","Nominal, 3.3 V",0.245819087903,V,Sensors.log
+Sensors,1,en_low,0.000164991753991,V,Highest EN while RESET held,"Nominal, 3.3 V",0.000164991753991,V,Sensors.log
+Sensors,1,en_release,18.864007096,ms,Time from simulation start to 75% of rail on EN after button release,"Nominal, 3.3 V",0.018864007096,s,Sensors.log
+Sensors,1,boot_low,0.000164991753991,V,Highest BOOT voltage while pressed,"Nominal, 3.3 V",0.000164991753991,V,Sensors.log
+Sensors,1,boot_high,3.29999995232,V,Lowest BOOT voltage after release,"Nominal, 3.3 V",3.29999995232,V,Sensors.log
+Sensors,1,cal_low,0.000164991753991,V,Highest CAL voltage while pressed,"Nominal, 3.3 V",0.000164991753991,V,Sensors.log
+Sensors,1,cal_high,3.29999995232,V,Lowest CAL voltage after release,"Nominal, 3.3 V",3.29999995232,V,Sensors.log
+Sensors,1,led_on,1.18955213111,mA,Mean LED current while on,"Nominal, 3.3 V",0.00118955213111,A,Sensors.log
+Sensors,1,led_off,0E+2,mA,Highest LED current while off,"Nominal, 3.3 V",0.0,A,Sensors.log
+Sensors,1,cc1v,0.940959393978,V,CC1 at 22 ms,"Nominal, 3.3 V",0.940959393978,V,Sensors.log
+Sensors,1,cc2v,2.55000003335E-8,V,CC2 at 22 ms,"Nominal, 3.3 V",2.55000003335e-08,V,Sensors.log
+Sensors,2,flat1,1.95063555241,V,Thumb ADC input 7 kΩ at 10 ms,"3.1 V, lower R and C",1.95063555241,V,Sensors.log
+Sensors,2,bent1,0.227501943707,V,Thumb ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, lower R and C",0.227501943707,V,Sensors.log
+Sensors,2,settled1,0.228038569554,V,"Thumb ADC input at 19 ms, 8 ms after resistance change","3.1 V, lower R and C",0.228038569554,V,Sensors.log
+Sensors,2,flat2,1.95063555241,V,Index ADC input 7 kΩ at 10 ms,"3.1 V, lower R and C",1.95063555241,V,Sensors.log
+Sensors,2,bent2,0.227501943707,V,Index ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, lower R and C",0.227501943707,V,Sensors.log
+Sensors,2,settled2,0.228038569554,V,"Index ADC input at 19 ms, 8 ms after resistance change","3.1 V, lower R and C",0.228038569554,V,Sensors.log
+Sensors,2,flat3,1.95063555241,V,Middle ADC input 7 kΩ at 10 ms,"3.1 V, lower R and C",1.95063555241,V,Sensors.log
+Sensors,2,bent3,0.227501943707,V,Middle ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, lower R and C",0.227501943707,V,Sensors.log
+Sensors,2,settled3,0.228038569554,V,"Middle ADC input at 19 ms, 8 ms after resistance change","3.1 V, lower R and C",0.228038569554,V,Sensors.log
+Sensors,2,flat4,1.95063555241,V,Ring ADC input 7 kΩ at 10 ms,"3.1 V, lower R and C",1.95063555241,V,Sensors.log
+Sensors,2,bent4,0.227501943707,V,Ring ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, lower R and C",0.227501943707,V,Sensors.log
+Sensors,2,settled4,0.228038569554,V,"Ring ADC input at 19 ms, 8 ms after resistance change","3.1 V, lower R and C",0.228038569554,V,Sensors.log
+Sensors,2,flat5,1.95063555241,V,Pinky ADC input 7 kΩ at 10 ms,"3.1 V, lower R and C",1.95063555241,V,Sensors.log
+Sensors,2,bent5,0.227501943707,V,Pinky ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, lower R and C",0.227501943707,V,Sensors.log
+Sensors,2,settled5,0.228038569554,V,"Pinky ADC input at 19 ms, 8 ms after resistance change","3.1 V, lower R and C",0.228038569554,V,Sensors.log
+Sensors,2,flat6,1.95063555241,V,Wrist ADC input 7 kΩ at 10 ms,"3.1 V, lower R and C",1.95063555241,V,Sensors.log
+Sensors,2,bent6,0.227501943707,V,Wrist ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, lower R and C",0.227501943707,V,Sensors.log
+Sensors,2,settled6,0.228038569554,V,"Wrist ADC input at 19 ms, 8 ms after resistance change","3.1 V, lower R and C",0.228038569554,V,Sensors.log
+Sensors,2,en_low,0.000156557754963,V,Highest EN while RESET held,"3.1 V, lower R and C",0.000156557754963,V,Sensors.log
+Sensors,2,en_release,17.3529926285,ms,Time from simulation start to 75% of rail on EN after button release,"3.1 V, lower R and C",0.0173529926285,s,Sensors.log
+Sensors,2,boot_low,0.000156557754963,V,Highest BOOT voltage while pressed,"3.1 V, lower R and C",0.000156557754963,V,Sensors.log
+Sensors,2,boot_high,3.09999990463,V,Lowest BOOT voltage after release,"3.1 V, lower R and C",3.09999990463,V,Sensors.log
+Sensors,2,cal_low,0.000156557754963,V,Highest CAL voltage while pressed,"3.1 V, lower R and C",0.000156557754963,V,Sensors.log
+Sensors,2,cal_high,3.09999990463,V,Lowest CAL voltage after release,"3.1 V, lower R and C",3.09999990463,V,Sensors.log
+Sensors,2,led_on,1.01025751792,mA,Mean LED current while on,"3.1 V, lower R and C",0.00101025751792,A,Sensors.log
+Sensors,2,led_off,0E+2,mA,Highest LED current while off,"3.1 V, lower R and C",0.0,A,Sensors.log
+Sensors,2,cc1v,2.52450007565E-8,V,CC1 at 22 ms,"3.1 V, lower R and C",2.52450007565e-08,V,Sensors.log
+Sensors,2,cc2v,0.933306217194,V,CC2 at 22 ms,"3.1 V, lower R and C",0.933306217194,V,Sensors.log
+Sensors,3,flat1,2.2820084095,V,Thumb ADC input 7 kΩ at 10 ms,"3.6 V, higher R and C",2.2820084095,V,Sensors.log
+Sensors,3,bent1,0.269136101007,V,Thumb ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, higher R and C",0.269136101007,V,Sensors.log
+Sensors,3,settled1,0.272202321108,V,"Thumb ADC input at 19 ms, 8 ms after resistance change","3.6 V, higher R and C",0.272202321108,V,Sensors.log
+Sensors,3,flat2,2.2820084095,V,Index ADC input 7 kΩ at 10 ms,"3.6 V, higher R and C",2.2820084095,V,Sensors.log
+Sensors,3,bent2,0.269136101007,V,Index ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, higher R and C",0.269136101007,V,Sensors.log
+Sensors,3,settled2,0.272202321108,V,"Index ADC input at 19 ms, 8 ms after resistance change","3.6 V, higher R and C",0.272202321108,V,Sensors.log
+Sensors,3,flat3,2.2820084095,V,Middle ADC input 7 kΩ at 10 ms,"3.6 V, higher R and C",2.2820084095,V,Sensors.log
+Sensors,3,bent3,0.269136101007,V,Middle ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, higher R and C",0.269136101007,V,Sensors.log
+Sensors,3,settled3,0.272202321108,V,"Middle ADC input at 19 ms, 8 ms after resistance change","3.6 V, higher R and C",0.272202321108,V,Sensors.log
+Sensors,3,flat4,2.2820084095,V,Ring ADC input 7 kΩ at 10 ms,"3.6 V, higher R and C",2.2820084095,V,Sensors.log
+Sensors,3,bent4,0.269136101007,V,Ring ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, higher R and C",0.269136101007,V,Sensors.log
+Sensors,3,settled4,0.272202321108,V,"Ring ADC input at 19 ms, 8 ms after resistance change","3.6 V, higher R and C",0.272202321108,V,Sensors.log
+Sensors,3,flat5,2.2820084095,V,Pinky ADC input 7 kΩ at 10 ms,"3.6 V, higher R and C",2.2820084095,V,Sensors.log
+Sensors,3,bent5,0.269136101007,V,Pinky ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, higher R and C",0.269136101007,V,Sensors.log
+Sensors,3,settled5,0.272202321108,V,"Pinky ADC input at 19 ms, 8 ms after resistance change","3.6 V, higher R and C",0.272202321108,V,Sensors.log
+Sensors,3,flat6,2.2820084095,V,Wrist ADC input 7 kΩ at 10 ms,"3.6 V, higher R and C",2.2820084095,V,Sensors.log
+Sensors,3,bent6,0.269136101007,V,Wrist ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, higher R and C",0.269136101007,V,Sensors.log
+Sensors,3,settled6,0.272202321108,V,"Wrist ADC input at 19 ms, 8 ms after resistance change","3.6 V, higher R and C",0.272202321108,V,Sensors.log
+Sensors,3,en_low,0.000178208996658,V,Highest EN while RESET held,"3.6 V, higher R and C",0.000178208996658,V,Sensors.log
+Sensors,3,en_release,20.4027481829,ms,Time from simulation start to 75% of rail on EN after button release,"3.6 V, higher R and C",0.0204027481829,s,Sensors.log
+Sensors,3,boot_low,0.000178208996658,V,Highest BOOT voltage while pressed,"3.6 V, higher R and C",0.000178208996658,V,Sensors.log
+Sensors,3,boot_high,3.59999990463,V,Lowest BOOT voltage after release,"3.6 V, higher R and C",3.59999990463,V,Sensors.log
+Sensors,3,cal_low,0.000178208996658,V,Highest CAL voltage while pressed,"3.6 V, higher R and C",0.000178208996658,V,Sensors.log
+Sensors,3,cal_high,3.59999990463,V,Lowest CAL voltage after release,"3.6 V, higher R and C",3.59999990463,V,Sensors.log
+Sensors,3,led_on,1.46104919258,mA,Mean LED current while on,"3.6 V, higher R and C",0.00146104919258,A,Sensors.log
+Sensors,3,led_off,0E+2,mA,Highest LED current while off,"3.6 V, higher R and C",0.0,A,Sensors.log
+Sensors,3,cc1v,1.69988775253,V,CC1 at 22 ms,"3.6 V, higher R and C",1.69988775253,V,Sensors.log
+Sensors,3,cc2v,2.57549999105E-8,V,CC2 at 22 ms,"3.6 V, higher R and C",2.57549999105e-08,V,Sensors.log
+Sensors,4,flat1,1.96506273746,V,Thumb ADC input 7 kΩ at 10 ms,"3.1 V, higher R and C",1.96506273746,V,Sensors.log
+Sensors,4,bent1,0.231756076217,V,Thumb ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, higher R and C",0.231756076217,V,Sensors.log
+Sensors,4,settled1,0.23439643803,V,"Thumb ADC input at 19 ms, 8 ms after resistance change","3.1 V, higher R and C",0.23439643803,V,Sensors.log
+Sensors,4,flat2,1.96506273746,V,Index ADC input 7 kΩ at 10 ms,"3.1 V, higher R and C",1.96506273746,V,Sensors.log
+Sensors,4,bent2,0.231756076217,V,Index ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, higher R and C",0.231756076217,V,Sensors.log
+Sensors,4,settled2,0.23439643803,V,"Index ADC input at 19 ms, 8 ms after resistance change","3.1 V, higher R and C",0.23439643803,V,Sensors.log
+Sensors,4,flat3,1.96506273746,V,Middle ADC input 7 kΩ at 10 ms,"3.1 V, higher R and C",1.96506273746,V,Sensors.log
+Sensors,4,bent3,0.231756076217,V,Middle ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, higher R and C",0.231756076217,V,Sensors.log
+Sensors,4,settled3,0.23439643803,V,"Middle ADC input at 19 ms, 8 ms after resistance change","3.1 V, higher R and C",0.23439643803,V,Sensors.log
+Sensors,4,flat4,1.96506273746,V,Ring ADC input 7 kΩ at 10 ms,"3.1 V, higher R and C",1.96506273746,V,Sensors.log
+Sensors,4,bent4,0.231756076217,V,Ring ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, higher R and C",0.231756076217,V,Sensors.log
+Sensors,4,settled4,0.23439643803,V,"Ring ADC input at 19 ms, 8 ms after resistance change","3.1 V, higher R and C",0.23439643803,V,Sensors.log
+Sensors,4,flat5,1.96506273746,V,Pinky ADC input 7 kΩ at 10 ms,"3.1 V, higher R and C",1.96506273746,V,Sensors.log
+Sensors,4,bent5,0.231756076217,V,Pinky ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, higher R and C",0.231756076217,V,Sensors.log
+Sensors,4,settled5,0.23439643803,V,"Pinky ADC input at 19 ms, 8 ms after resistance change","3.1 V, higher R and C",0.23439643803,V,Sensors.log
+Sensors,4,flat6,1.96506273746,V,Wrist ADC input 7 kΩ at 10 ms,"3.1 V, higher R and C",1.96506273746,V,Sensors.log
+Sensors,4,bent6,0.231756076217,V,Wrist ADC input at 28 ms after change to 150 kΩ or fault,"3.1 V, higher R and C",0.231756076217,V,Sensors.log
+Sensors,4,settled6,0.23439643803,V,"Wrist ADC input at 19 ms, 8 ms after resistance change","3.1 V, higher R and C",0.23439643803,V,Sensors.log
+Sensors,4,en_low,0.00015345774591,V,Highest EN while RESET held,"3.1 V, higher R and C",0.00015345774591,V,Sensors.log
+Sensors,4,en_release,20.4027488164,ms,Time from simulation start to 75% of rail on EN after button release,"3.1 V, higher R and C",0.0204027488164,s,Sensors.log
+Sensors,4,boot_low,0.00015345774591,V,Highest BOOT voltage while pressed,"3.1 V, higher R and C",0.00015345774591,V,Sensors.log
+Sensors,4,boot_high,3.09999990463,V,Lowest BOOT voltage after release,"3.1 V, higher R and C",3.09999990463,V,Sensors.log
+Sensors,4,cal_low,0.00015345774591,V,Highest CAL voltage while pressed,"3.1 V, higher R and C",0.00015345774591,V,Sensors.log
+Sensors,4,cal_high,3.09999990463,V,Lowest CAL voltage after release,"3.1 V, higher R and C",3.09999990463,V,Sensors.log
+Sensors,4,led_on,0.991438981146,mA,Mean LED current while on,"3.1 V, higher R and C",0.000991438981146,A,Sensors.log
+Sensors,4,led_off,0E+2,mA,Highest LED current while off,"3.1 V, higher R and C",0.0,A,Sensors.log
+Sensors,4,cc1v,2.57549999105E-8,V,CC1 at 22 ms,"3.1 V, higher R and C",2.57549999105e-08,V,Sensors.log
+Sensors,4,cc2v,1.69988775253,V,CC2 at 22 ms,"3.1 V, higher R and C",1.69988775253,V,Sensors.log
+Sensors,5,flat1,2.26525425911,V,Thumb ADC input 7 kΩ at 10 ms,"3.6 V, lower R and C",2.26525425911,V,Sensors.log
+Sensors,5,bent1,0.264195799828,V,Thumb ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, lower R and C",0.264195799828,V,Sensors.log
+Sensors,5,settled1,0.264818983572,V,"Thumb ADC input at 19 ms, 8 ms after resistance change","3.6 V, lower R and C",0.264818983572,V,Sensors.log
+Sensors,5,flat2,2.26525425911,V,Index ADC input 7 kΩ at 10 ms,"3.6 V, lower R and C",2.26525425911,V,Sensors.log
+Sensors,5,bent2,0.264195799828,V,Index ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, lower R and C",0.264195799828,V,Sensors.log
+Sensors,5,settled2,0.264818983572,V,"Index ADC input at 19 ms, 8 ms after resistance change","3.6 V, lower R and C",0.264818983572,V,Sensors.log
+Sensors,5,flat3,2.26525425911,V,Middle ADC input 7 kΩ at 10 ms,"3.6 V, lower R and C",2.26525425911,V,Sensors.log
+Sensors,5,bent3,0.264195799828,V,Middle ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, lower R and C",0.264195799828,V,Sensors.log
+Sensors,5,settled3,0.264818983572,V,"Middle ADC input at 19 ms, 8 ms after resistance change","3.6 V, lower R and C",0.264818983572,V,Sensors.log
+Sensors,5,flat4,2.26525425911,V,Ring ADC input 7 kΩ at 10 ms,"3.6 V, lower R and C",2.26525425911,V,Sensors.log
+Sensors,5,bent4,0.264195799828,V,Ring ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, lower R and C",0.264195799828,V,Sensors.log
+Sensors,5,settled4,0.264818983572,V,"Ring ADC input at 19 ms, 8 ms after resistance change","3.6 V, lower R and C",0.264818983572,V,Sensors.log
+Sensors,5,flat5,2.26525425911,V,Pinky ADC input 7 kΩ at 10 ms,"3.6 V, lower R and C",2.26525425911,V,Sensors.log
+Sensors,5,bent5,0.264195799828,V,Pinky ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, lower R and C",0.264195799828,V,Sensors.log
+Sensors,5,settled5,0.264818983572,V,"Pinky ADC input at 19 ms, 8 ms after resistance change","3.6 V, lower R and C",0.264818983572,V,Sensors.log
+Sensors,5,flat6,2.26525425911,V,Wrist ADC input 7 kΩ at 10 ms,"3.6 V, lower R and C",2.26525425911,V,Sensors.log
+Sensors,5,bent6,0.264195799828,V,Wrist ADC input at 28 ms after change to 150 kΩ or fault,"3.6 V, lower R and C",0.264195799828,V,Sensors.log
+Sensors,5,settled6,0.264818983572,V,"Wrist ADC input at 19 ms, 8 ms after resistance change","3.6 V, lower R and C",0.264818983572,V,Sensors.log
+Sensors,5,en_low,0.000181808994967,V,Highest EN while RESET held,"3.6 V, lower R and C",0.000181808994967,V,Sensors.log
+Sensors,5,en_release,17.3529929856,ms,Time from simulation start to 75% of rail on EN after button release,"3.6 V, lower R and C",0.0173529929856,s,Sensors.log
+Sensors,5,boot_low,0.000181808994967,V,Highest BOOT voltage while pressed,"3.6 V, lower R and C",0.000181808994967,V,Sensors.log
+Sensors,5,boot_high,3.59999990463,V,Lowest BOOT voltage after release,"3.6 V, lower R and C",3.59999990463,V,Sensors.log
+Sensors,5,cal_low,0.000181808994967,V,Highest CAL voltage while pressed,"3.6 V, lower R and C",0.000181808994967,V,Sensors.log
+Sensors,5,cal_high,3.59999990463,V,Lowest CAL voltage after release,"3.6 V, lower R and C",3.59999990463,V,Sensors.log
+Sensors,5,led_on,1.48922565859,mA,Mean LED current while on,"3.6 V, lower R and C",0.00148922565859,A,Sensors.log
+Sensors,5,led_off,0E+2,mA,Highest LED current while off,"3.6 V, lower R and C",0.0,A,Sensors.log
+Sensors,5,cc1v,0.413520276546,V,CC1 at 22 ms,"3.6 V, lower R and C",0.413520276546,V,Sensors.log
+Sensors,5,cc2v,2.52450007565E-8,V,CC2 at 22 ms,"3.6 V, lower R and C",2.52450007565e-08,V,Sensors.log
+Sensors,6,flat1,2.08421063423,V,Thumb ADC input 7 kΩ at 10 ms,"3.3 V, higher C",2.08421063423,V,Sensors.log
+Sensors,6,bent1,0.244446158409,V,Thumb ADC input at 28 ms after change to 150 kΩ or fault,"3.3 V, higher C",0.244446158409,V,Sensors.log
+Sensors,6,settled1,0.247085552857,V,"Thumb ADC input at 19 ms, 8 ms after resistance change","3.3 V, higher C",0.247085552857,V,Sensors.log
+Sensors,6,flat2,2.08421063423,V,Index ADC input 7 kΩ at 10 ms,"3.3 V, higher C",2.08421063423,V,Sensors.log
+Sensors,6,bent2,0.244446158409,V,Index ADC input at 28 ms after change to 150 kΩ or fault,"3.3 V, higher C",0.244446158409,V,Sensors.log
+Sensors,6,settled2,0.247085552857,V,"Index ADC input at 19 ms, 8 ms after resistance change","3.3 V, higher C",0.247085552857,V,Sensors.log
+Sensors,6,flat3,2.08421063423,V,Middle ADC input 7 kΩ at 10 ms,"3.3 V, higher C",2.08421063423,V,Sensors.log
+Sensors,6,bent3,0.244446158409,V,Middle ADC input at 28 ms after change to 150 kΩ or fault,"3.3 V, higher C",0.244446158409,V,Sensors.log
+Sensors,6,settled3,0.247085552857,V,"Middle ADC input at 19 ms, 8 ms after resistance change","3.3 V, higher C",0.247085552857,V,Sensors.log
+Sensors,6,flat4,2.08421063423,V,Ring ADC input 7 kΩ at 10 ms,"3.3 V, higher C",2.08421063423,V,Sensors.log
+Sensors,6,bent4,0.244446158409,V,Ring ADC input at 28 ms after change to 150 kΩ or fault,"3.3 V, higher C",0.244446158409,V,Sensors.log
+Sensors,6,settled4,0.247085552857,V,"Ring ADC input at 19 ms, 8 ms after resistance change","3.3 V, higher C",0.247085552857,V,Sensors.log
+Sensors,6,flat5,2.08421063423,V,Pinky ADC input 7 kΩ at 10 ms,"3.3 V, higher C",2.08421063423,V,Sensors.log
+Sensors,6,bent5,0.244446158409,V,Pinky ADC input at 28 ms after change to 150 kΩ or fault,"3.3 V, higher C",0.244446158409,V,Sensors.log
+Sensors,6,settled5,0.247085552857,V,"Pinky ADC input at 19 ms, 8 ms after resistance change","3.3 V, higher C",0.247085552857,V,Sensors.log
+Sensors,6,flat6,2.08421063423,V,Wrist ADC input 7 kΩ at 10 ms,"3.3 V, higher C",2.08421063423,V,Sensors.log
+Sensors,6,bent6,0.244446158409,V,Wrist ADC input at 28 ms after change to 150 kΩ or fault,"3.3 V, higher C",0.244446158409,V,Sensors.log
+Sensors,6,settled6,0.247085552857,V,"Wrist ADC input at 19 ms, 8 ms after resistance change","3.3 V, higher C",0.247085552857,V,Sensors.log
+Sensors,6,en_low,0.000164991753991,V,Highest EN while RESET held,"3.3 V, higher C",0.000164991753991,V,Sensors.log
+Sensors,6,en_release,20.2502556871,ms,Time from simulation start to 75% of rail on EN after button release,"3.3 V, higher C",0.0202502556871,s,Sensors.log
+Sensors,6,boot_low,0.000164991753991,V,Highest BOOT voltage while pressed,"3.3 V, higher C",0.000164991753991,V,Sensors.log
+Sensors,6,boot_high,3.29999995232,V,Lowest BOOT voltage after release,"3.3 V, higher C",3.29999995232,V,Sensors.log
+Sensors,6,cal_low,0.000164991753991,V,Highest CAL voltage while pressed,"3.3 V, higher C",0.000164991753991,V,Sensors.log
+Sensors,6,cal_high,3.29999995232,V,Lowest CAL voltage after release,"3.3 V, higher C",3.29999995232,V,Sensors.log
+Sensors,6,led_on,1.18955213111,mA,Mean LED current while on,"3.3 V, higher C",0.00118955213111,A,Sensors.log
+Sensors,6,led_off,0E+2,mA,Highest LED current while off,"3.3 V, higher C",0.0,A,Sensors.log
+Sensors,6,cc1v,2.55000003335E-8,V,CC1 at 22 ms,"3.3 V, higher C",2.55000003335e-08,V,Sensors.log
+Sensors,6,cc2v,0.417348623276,V,CC2 at 22 ms,"3.3 V, higher C",0.417348623276,V,Sensors.log
+Sensors,7,flat1,2.08421063423,V,Thumb ADC input 7 kΩ at 10 ms,Open sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,7,bent1,0.0000019036709773,V,Thumb ADC input at 28 ms after change to 150 kΩ or fault,Open sensor at 11 ms,1.9036709773e-06,V,Sensors.log
+Sensors,7,settled1,0.00265477838706,V,"Thumb ADC input at 19 ms, 8 ms after resistance change",Open sensor at 11 ms,0.00265477838706,V,Sensors.log
+Sensors,7,flat2,2.08421063423,V,Index ADC input 7 kΩ at 10 ms,Open sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,7,bent2,0.0000019036709773,V,Index ADC input at 28 ms after change to 150 kΩ or fault,Open sensor at 11 ms,1.9036709773e-06,V,Sensors.log
+Sensors,7,settled2,0.00265477838706,V,"Index ADC input at 19 ms, 8 ms after resistance change",Open sensor at 11 ms,0.00265477838706,V,Sensors.log
+Sensors,7,flat3,2.08421063423,V,Middle ADC input 7 kΩ at 10 ms,Open sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,7,bent3,0.0000019036709773,V,Middle ADC input at 28 ms after change to 150 kΩ or fault,Open sensor at 11 ms,1.9036709773e-06,V,Sensors.log
+Sensors,7,settled3,0.00265477838706,V,"Middle ADC input at 19 ms, 8 ms after resistance change",Open sensor at 11 ms,0.00265477838706,V,Sensors.log
+Sensors,7,flat4,2.08421063423,V,Ring ADC input 7 kΩ at 10 ms,Open sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,7,bent4,0.0000019036709773,V,Ring ADC input at 28 ms after change to 150 kΩ or fault,Open sensor at 11 ms,1.9036709773e-06,V,Sensors.log
+Sensors,7,settled4,0.00265477838706,V,"Ring ADC input at 19 ms, 8 ms after resistance change",Open sensor at 11 ms,0.00265477838706,V,Sensors.log
+Sensors,7,flat5,2.08421063423,V,Pinky ADC input 7 kΩ at 10 ms,Open sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,7,bent5,0.0000019036709773,V,Pinky ADC input at 28 ms after change to 150 kΩ or fault,Open sensor at 11 ms,1.9036709773e-06,V,Sensors.log
+Sensors,7,settled5,0.00265477838706,V,"Pinky ADC input at 19 ms, 8 ms after resistance change",Open sensor at 11 ms,0.00265477838706,V,Sensors.log
+Sensors,7,flat6,2.08421063423,V,Wrist ADC input 7 kΩ at 10 ms,Open sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,7,bent6,0.0000019036709773,V,Wrist ADC input at 28 ms after change to 150 kΩ or fault,Open sensor at 11 ms,1.9036709773e-06,V,Sensors.log
+Sensors,7,settled6,0.00265477838706,V,"Wrist ADC input at 19 ms, 8 ms after resistance change",Open sensor at 11 ms,0.00265477838706,V,Sensors.log
+Sensors,7,en_low,0.000164991753991,V,Highest EN while RESET held,Open sensor at 11 ms,0.000164991753991,V,Sensors.log
+Sensors,7,en_release,18.864007096,ms,Time from simulation start to 75% of rail on EN after button release,Open sensor at 11 ms,0.018864007096,s,Sensors.log
+Sensors,7,boot_low,0.000164991753991,V,Highest BOOT voltage while pressed,Open sensor at 11 ms,0.000164991753991,V,Sensors.log
+Sensors,7,boot_high,3.29999995232,V,Lowest BOOT voltage after release,Open sensor at 11 ms,3.29999995232,V,Sensors.log
+Sensors,7,cal_low,0.000164991753991,V,Highest CAL voltage while pressed,Open sensor at 11 ms,0.000164991753991,V,Sensors.log
+Sensors,7,cal_high,3.29999995232,V,Lowest CAL voltage after release,Open sensor at 11 ms,3.29999995232,V,Sensors.log
+Sensors,7,led_on,1.18955213111,mA,Mean LED current while on,Open sensor at 11 ms,0.00118955213111,A,Sensors.log
+Sensors,7,led_off,0E+2,mA,Highest LED current while off,Open sensor at 11 ms,0.0,A,Sensors.log
+Sensors,7,cc1v,0.940959393978,V,CC1 at 22 ms,Open sensor at 11 ms,0.940959393978,V,Sensors.log
+Sensors,7,cc2v,2.55000003335E-8,V,CC2 at 22 ms,Open sensor at 11 ms,2.55000003335e-08,V,Sensors.log
+Sensors,8,flat1,2.08421063423,V,Thumb ADC input 7 kΩ at 10 ms,Shorted sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,8,bent1,3.29972505569,V,Thumb ADC input at 28 ms after change to 150 kΩ or fault,Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,settled1,3.29972505569,V,"Thumb ADC input at 19 ms, 8 ms after resistance change",Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,flat2,2.08421063423,V,Index ADC input 7 kΩ at 10 ms,Shorted sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,8,bent2,3.29972505569,V,Index ADC input at 28 ms after change to 150 kΩ or fault,Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,settled2,3.29972505569,V,"Index ADC input at 19 ms, 8 ms after resistance change",Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,flat3,2.08421063423,V,Middle ADC input 7 kΩ at 10 ms,Shorted sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,8,bent3,3.29972505569,V,Middle ADC input at 28 ms after change to 150 kΩ or fault,Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,settled3,3.29972505569,V,"Middle ADC input at 19 ms, 8 ms after resistance change",Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,flat4,2.08421063423,V,Ring ADC input 7 kΩ at 10 ms,Shorted sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,8,bent4,3.29972505569,V,Ring ADC input at 28 ms after change to 150 kΩ or fault,Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,settled4,3.29972505569,V,"Ring ADC input at 19 ms, 8 ms after resistance change",Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,flat5,2.08421063423,V,Pinky ADC input 7 kΩ at 10 ms,Shorted sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,8,bent5,3.29972505569,V,Pinky ADC input at 28 ms after change to 150 kΩ or fault,Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,settled5,3.29972505569,V,"Pinky ADC input at 19 ms, 8 ms after resistance change",Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,flat6,2.08421063423,V,Wrist ADC input 7 kΩ at 10 ms,Shorted sensor at 11 ms,2.08421063423,V,Sensors.log
+Sensors,8,bent6,3.29972505569,V,Wrist ADC input at 28 ms after change to 150 kΩ or fault,Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,settled6,3.29972505569,V,"Wrist ADC input at 19 ms, 8 ms after resistance change",Shorted sensor at 11 ms,3.29972505569,V,Sensors.log
+Sensors,8,en_low,0.000164991753991,V,Highest EN while RESET held,Shorted sensor at 11 ms,0.000164991753991,V,Sensors.log
+Sensors,8,en_release,18.8640070544,ms,Time from simulation start to 75% of rail on EN after button release,Shorted sensor at 11 ms,0.0188640070544,s,Sensors.log
+Sensors,8,boot_low,0.000164991753991,V,Highest BOOT voltage while pressed,Shorted sensor at 11 ms,0.000164991753991,V,Sensors.log
+Sensors,8,boot_high,3.29999995232,V,Lowest BOOT voltage after release,Shorted sensor at 11 ms,3.29999995232,V,Sensors.log
+Sensors,8,cal_low,0.000164991753991,V,Highest CAL voltage while pressed,Shorted sensor at 11 ms,0.000164991753991,V,Sensors.log
+Sensors,8,cal_high,3.29999995232,V,Lowest CAL voltage after release,Shorted sensor at 11 ms,3.29999995232,V,Sensors.log
+Sensors,8,led_on,1.18955213111,mA,Mean LED current while on,Shorted sensor at 11 ms,0.00118955213111,A,Sensors.log
+Sensors,8,led_off,0E+2,mA,Highest LED current while off,Shorted sensor at 11 ms,0.0,A,Sensors.log
+Sensors,8,cc1v,2.55000003335E-8,V,CC1 at 22 ms,Shorted sensor at 11 ms,2.55000003335e-08,V,Sensors.log
+Sensors,8,cc2v,0.940959393978,V,CC2 at 22 ms,Shorted sensor at 11 ms,0.940959393978,V,Sensors.log
+Serial,1,delay_tx,11.2345427386,ns,ESP32 TX 50% crossing to CH340C input 75% crossing,"3.3 V, 15 pF UART load",1.12345427386e-08,s,Serial.log
+Serial,1,tx_hi,3.29999995232,V,CH340C RX input at 600 ns,"3.3 V, 15 pF UART load",3.29999995232,V,Serial.log
+Serial,1,tx_lo,3.5439039004E-27,V,CH340C RX input at 1.6 µs,"3.3 V, 15 pF UART load",3.5439039004e-27,V,Serial.log
+Serial,1,rx_hi,3.29999995232,V,ESP32 RX input at 1.6 µs,"3.3 V, 15 pF UART load",3.29999995232,V,Serial.log
+Serial,1,rx_lo,0.0,V,ESP32 RX input at 600 ns,"3.3 V, 15 pF UART load",0.0,V,Serial.log
+Serial,1,dp_diff,3.29999995232,V,D+ minus D− at 192 ns,"3.3 V, 15 pF UART load",3.29999995232,V,Serial.log
+Serial,1,dn_diff,3.29999995232,V,D− minus D+ at 275 ns,"3.3 V, 15 pF UART load",3.29999995232,V,Serial.log
+Serial,1,diff_rise,4.84078123525,ns,D+ single-ended rise from 10% to 90% on capacitive load,"3.3 V, 15 pF UART load",4.84078123525e-09,s,Serial.log
+Serial,2,delay_tx,39.130614227,ns,ESP32 TX 50% crossing to CH340C input 75% crossing,"3.1 V, 50 pF UART load",3.9130614227e-08,s,Serial.log
+Serial,2,tx_hi,3.09999990463,V,CH340C RX input at 600 ns,"3.1 V, 50 pF UART load",3.09999990463,V,Serial.log
+Serial,2,tx_lo,6.76288362911E-8,V,CH340C RX input at 1.6 µs,"3.1 V, 50 pF UART load",6.76288362911e-08,V,Serial.log
+Serial,2,rx_hi,3.09999990463,V,ESP32 RX input at 1.6 µs,"3.1 V, 50 pF UART load",3.09999990463,V,Serial.log
+Serial,2,rx_lo,0.0,V,ESP32 RX input at 600 ns,"3.1 V, 50 pF UART load",0.0,V,Serial.log
+Serial,2,dp_diff,3.09999990463,V,D+ minus D− at 192 ns,"3.1 V, 50 pF UART load",3.09999990463,V,Serial.log
+Serial,2,dn_diff,3.09999990463,V,D− minus D+ at 275 ns,"3.1 V, 50 pF UART load",3.09999990463,V,Serial.log
+Serial,2,diff_rise,4.90517216716,ns,D+ single-ended rise from 10% to 90% on capacitive load,"3.1 V, 50 pF UART load",4.90517216716e-09,s,Serial.log
+Serial,3,delay_tx,75.4336238972,ns,ESP32 TX 50% crossing to CH340C input 75% crossing,"3.4 V, 100 pF UART load",7.54336238972e-08,s,Serial.log
+Serial,3,tx_hi,3.39963693619,V,CH340C RX input at 600 ns,"3.4 V, 100 pF UART load",3.39963693619,V,Serial.log
+Serial,3,tx_lo,0.000363001000369,V,CH340C RX input at 1.6 µs,"3.4 V, 100 pF UART load",0.000363001000369,V,Serial.log
+Serial,3,rx_hi,3.40000009537,V,ESP32 RX input at 1.6 µs,"3.4 V, 100 pF UART load",3.40000009537,V,Serial.log
+Serial,3,rx_lo,0.0,V,ESP32 RX input at 600 ns,"3.4 V, 100 pF UART load",0.0,V,Serial.log
+Serial,3,dp_diff,3.40000009537,V,D+ minus D− at 192 ns,"3.4 V, 100 pF UART load",3.40000009537,V,Serial.log
+Serial,3,dn_diff,3.40000009537,V,D− minus D+ at 275 ns,"3.4 V, 100 pF UART load",3.40000009537,V,Serial.log
+Serial,3,diff_rise,5.01465629347,ns,D+ single-ended rise from 10% to 90% on capacitive load,"3.4 V, 100 pF UART load",5.01465629347e-09,s,Serial.log
+Serial,4,delay_tx,117.292838928,ns,ESP32 TX 50% crossing to CH340C input 75% crossing,"3.3 V, 150 pF UART load",1.17292838928e-07,s,Serial.log
+Serial,4,tx_hi,3.29078164101,V,CH340C RX input at 600 ns,"3.3 V, 150 pF UART load",3.29078164101,V,Serial.log
+Serial,4,tx_lo,0.00921837538481,V,CH340C RX input at 1.6 µs,"3.3 V, 150 pF UART load",0.00921837538481,V,Serial.log
+Serial,4,rx_hi,3.29999995232,V,ESP32 RX input at 1.6 µs,"3.3 V, 150 pF UART load",3.29999995232,V,Serial.log
+Serial,4,rx_lo,2.30121752435E-22,V,ESP32 RX input at 600 ns,"3.3 V, 150 pF UART load",2.30121752435e-22,V,Serial.log
+Serial,4,dp_diff,3.29999995232,V,D+ minus D− at 192 ns,"3.3 V, 150 pF UART load",3.29999995232,V,Serial.log
+Serial,4,dn_diff,3.29999995232,V,D− minus D+ at 275 ns,"3.3 V, 150 pF UART load",3.29999995232,V,Serial.log
+Serial,4,diff_rise,5.41126468661,ns,D+ single-ended rise from 10% to 90% on capacitive load,"3.3 V, 150 pF UART load",5.41126468661e-09,s,Serial.log

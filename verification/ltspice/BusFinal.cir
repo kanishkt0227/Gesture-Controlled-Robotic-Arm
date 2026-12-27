@@ -1,0 +1,78 @@
+* Glove - translated sensor bus and active-low interrupt (transient)
+* 100 kHz push-low / release. Six corners include wiring load, rail and threshold spread.
+* DMG1012T approximation: LEVEL1, unity aspect ratio, forward body diode, fixed capacitors.
+* This is a screening model, not a vendor characterization. Cpar is per side in addition to Q.
+* Case 1 nominal, 2 medium, 3 heavy, 4 high threshold, 5 low threshold, 6 maximum sink.
+.step param trial list 1 2 3 4 5 6
+.param cpar=table(trial,1,25p,2,60p,3,100p,4,100p,5,100p,6,25p)
+.param vlow=table(trial,1,1.8,2,1.8,3,1.8,4,1.746,5,1.854,6,1.854)
+.param vhigh=table(trial,1,3.3,2,3.3,3,3.3,4,3.2,5,3.4,6,3.4)
+.param vtq=table(trial,1,.75,2,.75,3,.75,4,1,5,.5,6,.5)
+.param rf=table(trial,1,1,2,1,3,1,4,1.01,5,1.01,6,.99)
+VLo VL 0 {vlow}
+VHi VH 0 {vhigh}
+.model Ntran NMOS (LEVEL=1 VTO={vtq} KP=2.1 RD=.08 RS=.08 IS=2e-14)
+* Finite slew open-drain test sources. SDA is pulled by U1 first and U2 second.
+* SCL is driven by U1. 50 us low pulse at U2 INT1. Static sink checks use driver resistances.
+Vmaster M 0 PULSE(0 1 1u 120n 120n 4.8u 30u)
+Vslave S 0 PULSE(0 1 11u 120n 120n 4.8u 30u)
+Vclock K 0 PULSE(0 1 3u 120n 120n 4.8u 10u)
+Vinterrupt IRQ 0 PULSE(0 1 2u 100n 100n 50u 100u)
+Bmaster SDA_H 0 I=V(SDA_H)*V(M)/45
+Bslave SDA_L 0 I=V(SDA_L)*V(S)/133
+Bclock SCL_H 0 I=V(SCL_H)*V(K)/45
+Binterrupt INT_L 0 I=V(INT_L)*V(IRQ)/330
+* Q1 DMG1012T   G=1 S=2 D=3
+R12 VL SDA_L {2.2k*rf}
+R13 VH SDA_H {2.2k*rf}
+MQ1 SDA_H VL SDA_L SDA_L Ntran L=100u W=100u
+Cgs1 VL SDA_L 56p
+Cgd1 VL SDA_H 6p
+Cds1 SDA_H SDA_L 8p
+CbusL1 SDA_L 0 {cpar}
+CbusH1 SDA_H 0 {cpar}
+* Q2 DMG1012T   G=1 S=2 D=3
+R14 VL SCL_L {2.2k*rf}
+R15 VH SCL_H {2.2k*rf}
+MQ2 SCL_H VL SCL_L SCL_L Ntran L=100u W=100u
+Cgs2 VL SCL_L 56p
+Cgd2 VL SCL_H 6p
+Cds2 SCL_H SCL_L 8p
+CbusL2 SCL_L 0 {cpar}
+CbusH2 SCL_H 0 {cpar}
+* Q3 DMG1012T   G=1 S=2 D=3
+R16 VL INT_L {22k*rf}
+R17 VH INT_H {22k*rf}
+MQ3 INT_H VL INT_L INT_L Ntran L=100u W=100u
+Cgs3 VL INT_L 56p
+Cgd3 VL INT_H 6p
+Cds3 INT_H INT_L 8p
+CbusL3 INT_L 0 {cpar}
+CbusH3 INT_H 0 {cpar}
+.options plotwinsize=0
+.tran 0 65u 0 2n
+.save V(SDA_L) V(SDA_H) V(SCL_L) V(SCL_H) V(INT_L) V(INT_H) I(Bslave) I(Binterrupt) I(Bmaster) I(Bclock)
+.meas tran rise_SDA_L_1 TRIG V(SDA_L) VAL={.3*vlow} RISE=1 TARG V(SDA_L) VAL={.7*vlow} RISE=1
+.meas tran fall_SDA_L_1 TRIG V(SDA_L) VAL={.7*vlow} FALL=1 TARG V(SDA_L) VAL={.3*vlow} FALL=1
+.meas tran rise_SDA_L_2 TRIG V(SDA_L) VAL={.3*vlow} RISE=2 TARG V(SDA_L) VAL={.7*vlow} RISE=2
+.meas tran fall_SDA_L_2 TRIG V(SDA_L) VAL={.7*vlow} FALL=2 TARG V(SDA_L) VAL={.3*vlow} FALL=2
+.meas tran rise_SDA_H_1 TRIG V(SDA_H) VAL={.3*vhigh} RISE=1 TARG V(SDA_H) VAL={.7*vhigh} RISE=1
+.meas tran fall_SDA_H_1 TRIG V(SDA_H) VAL={.7*vhigh} FALL=1 TARG V(SDA_H) VAL={.3*vhigh} FALL=1
+.meas tran rise_SDA_H_2 TRIG V(SDA_H) VAL={.3*vhigh} RISE=2 TARG V(SDA_H) VAL={.7*vhigh} RISE=2
+.meas tran fall_SDA_H_2 TRIG V(SDA_H) VAL={.7*vhigh} FALL=2 TARG V(SDA_H) VAL={.3*vhigh} FALL=2
+.meas tran rise_SCL_L_1 TRIG V(SCL_L) VAL={.3*vlow} RISE=1 TARG V(SCL_L) VAL={.7*vlow} RISE=1
+.meas tran fall_SCL_L_1 TRIG V(SCL_L) VAL={.7*vlow} FALL=1 TARG V(SCL_L) VAL={.3*vlow} FALL=1
+.meas tran rise_SCL_H_1 TRIG V(SCL_H) VAL={.3*vhigh} RISE=1 TARG V(SCL_H) VAL={.7*vhigh} RISE=1
+.meas tran fall_SCL_H_1 TRIG V(SCL_H) VAL={.7*vhigh} FALL=1 TARG V(SCL_H) VAL={.3*vhigh} FALL=1
+.meas tran rise_INT_H_1 TRIG V(INT_H) VAL={.3*vhigh} RISE=1 TARG V(INT_H) VAL={.7*vhigh} RISE=1
+.meas tran low_SDA_L MAX V(SDA_L) FROM 2u TO 5u
+.meas tran low_SDA_H MAX V(SDA_H) FROM 12u TO 15u
+.meas tran low_SCL_L MAX V(SCL_L) FROM 4u TO 7u
+.meas tran low_INT_H MAX V(INT_H) FROM 4u TO 50u
+.meas tran low_INT_L MAX V(INT_L) FROM 4u TO 50u
+.meas tran sda_current MAX I(Bslave) FROM 12u TO 15u
+.meas tran irq_current MAX I(Binterrupt) FROM 4u TO 50u
+.meas tran irq_high FIND V(INT_H) AT=64u
+.meas tran scl_high FIND V(SCL_L) AT=12u
+.meas tran sda_high FIND V(SDA_H) AT=20u
+.end
