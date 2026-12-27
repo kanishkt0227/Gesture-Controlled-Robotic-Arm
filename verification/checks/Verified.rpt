@@ -1,0 +1,24 @@
+ERC report (2026-12-27T12:47:20, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /Glove_Schematic/
+
+***** Sheet /Glove_Schematic/Flex Input/
+
+***** Sheet /Glove_Schematic/IMU_Shifters/
+
+***** Sheet /Glove_Schematic/MCU_UART/
+
+***** Sheet /Glove_Schematic/Power/
+
+***** Sheet /Arm_Schematic/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

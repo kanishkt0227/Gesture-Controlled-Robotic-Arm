@@ -1,0 +1,250 @@
+﻿Reference,Pad,Net,Mapping
+C1,1,V1v8,matched
+C1,2,GNDREF,matched
+C2,1,V3v3,matched
+C2,2,GNDREF,matched
+C3,1,V3v3,matched
+C3,2,GNDREF,matched
+C4,1,V3v3,matched
+C4,2,GNDREF,matched
+C5,1,V3v3,matched
+C5,2,GNDREF,matched
+C6,1,V3v3,matched
+C6,2,GNDREF,matched
+C7,1,V1v8,matched
+C7,2,GNDREF,matched
+C8,1,V1v8,matched
+C8,2,GNDREF,matched
+C9,1,Net-(U2-REGOUT),matched
+C9,2,GNDREF,matched
+C10,1,V3v3,matched
+C10,2,GNDREF,matched
+C11,1,V1v8,matched
+C11,2,GNDREF,matched
+C12,1,/Glove_Schematic/Power/VIN_LDO,matched
+C12,2,GNDREF,matched
+C13,1,V3v3,matched
+C13,2,GNDREF,matched
+C14,1,/Glove_Schematic/MCU_UART/EN,matched
+C14,2,GNDREF,matched
+C15,1,/Glove_Schematic/Flex Input/FLEX1,matched
+C15,2,GNDREF,matched
+C16,1,/Glove_Schematic/Flex Input/FLEX2,matched
+C16,2,GNDREF,matched
+C17,1,/Glove_Schematic/Flex Input/FLEX3,matched
+C17,2,GNDREF,matched
+C18,1,/Glove_Schematic/Flex Input/FLEX4,matched
+C18,2,GNDREF,matched
+C19,1,/Glove_Schematic/Flex Input/FLEX5,matched
+C19,2,GNDREF,matched
+C20,1,/Glove_Schematic/Flex Input/FLEX_WRIST,matched
+C20,2,GNDREF,matched
+C21,1,/Glove_Schematic/Power/VBUS,matched
+C21,2,GNDREF,matched
+C22,1,/Glove_Schematic/Power/VBUS,matched
+C22,2,GNDREF,matched
+C23,1,Net-(U4-CT),matched
+C23,2,/Glove_Schematic/Power/VBUS,matched
+C24,1,V3v3,matched
+C24,2,GNDREF,matched
+D2,1,GNDREF,matched
+D2,2,Net-(D2-A),matched
+J3,A1,GNDREF,matched
+J3,A4,/Glove_Schematic/Power/VBUS,matched
+J3,A5,Net-(J3-CC1),matched
+J3,A6,/Glove_Schematic/Power/USB_DP,matched
+J3,A7,/Glove_Schematic/Power/USB_DN,matched
+J3,A8,unconnected-(J3-SBU1-PadA8),matched
+J3,A9,/Glove_Schematic/Power/VBUS,matched
+J3,A12,GNDREF,matched
+J3,B1,GNDREF,matched
+J3,B4,/Glove_Schematic/Power/VBUS,matched
+J3,B5,Net-(J3-CC2),matched
+J3,B6,/Glove_Schematic/Power/USB_DP,matched
+J3,B7,/Glove_Schematic/Power/USB_DN,matched
+J3,B8,unconnected-(J3-SBU2-PadB8),matched
+J3,B9,/Glove_Schematic/Power/VBUS,matched
+J3,B12,GNDREF,matched
+J3,SH,GNDREF,matched
+J4,1,V3v3,matched
+J4,2,/Glove_Schematic/Flex Input/FLEX1,matched
+J4,3,GNDREF,matched
+J5,1,V3v3,matched
+J5,2,/Glove_Schematic/Flex Input/FLEX2,matched
+J5,3,GNDREF,matched
+J6,1,V3v3,matched
+J6,2,/Glove_Schematic/Flex Input/FLEX3,matched
+J6,3,GNDREF,matched
+J7,1,V3v3,matched
+J7,2,/Glove_Schematic/Flex Input/FLEX4,matched
+J7,3,GNDREF,matched
+J8,1,V3v3,matched
+J8,2,/Glove_Schematic/Flex Input/FLEX5,matched
+J8,3,GNDREF,matched
+J9,1,V3v3,matched
+J9,2,/Glove_Schematic/Flex Input/FLEX_WRIST,matched
+J9,3,GNDREF,matched
+Q1,1,V1v8,matched
+Q1,2,/Glove_Schematic/IMU_Shifters/SDA_L,matched
+Q1,3,/Glove_Schematic/IMU_Shifters/I2C_SDA,matched
+Q2,1,V1v8,matched
+Q2,2,/Glove_Schematic/IMU_Shifters/SCL_L,matched
+Q2,3,/Glove_Schematic/IMU_Shifters/I2C_SCL,matched
+Q3,1,V1v8,matched
+Q3,2,/Glove_Schematic/IMU_Shifters/INT_L,matched
+Q3,3,/Glove_Schematic/IMU_Shifters/IMU_INT,matched
+R1,1,V3v3,matched
+R1,2,/Glove_Schematic/MCU_UART/EN,matched
+R2,1,V3v3,matched
+R2,2,/Glove_Schematic/MCU_UART/BOOT_N,matched
+R3,1,Net-(J3-CC2),matched
+R3,2,GNDREF,matched
+R4,1,Net-(J3-CC1),matched
+R4,2,GNDREF,matched
+R5,1,V3v3,matched
+R5,2,/Glove_Schematic/MCU_UART/CAL_N,matched
+R6,1,/Glove_Schematic/Flex Input/FLEX1,matched
+R6,2,GNDREF,matched
+R7,1,/Glove_Schematic/Flex Input/FLEX2,matched
+R7,2,GNDREF,matched
+R8,1,/Glove_Schematic/Flex Input/FLEX3,matched
+R8,2,GNDREF,matched
+R9,1,/Glove_Schematic/Flex Input/FLEX4,matched
+R9,2,GNDREF,matched
+R10,1,/Glove_Schematic/Flex Input/FLEX5,matched
+R10,2,GNDREF,matched
+R11,1,/Glove_Schematic/Flex Input/FLEX_WRIST,matched
+R11,2,GNDREF,matched
+R12,1,V1v8,matched
+R12,2,/Glove_Schematic/IMU_Shifters/SDA_L,matched
+R13,1,V3v3,matched
+R13,2,/Glove_Schematic/IMU_Shifters/I2C_SDA,matched
+R14,1,V1v8,matched
+R14,2,/Glove_Schematic/IMU_Shifters/SCL_L,matched
+R15,1,V3v3,matched
+R15,2,/Glove_Schematic/IMU_Shifters/I2C_SCL,matched
+R16,1,V1v8,matched
+R16,2,/Glove_Schematic/IMU_Shifters/INT_L,matched
+R17,1,V3v3,matched
+R17,2,/Glove_Schematic/IMU_Shifters/IMU_INT,matched
+R18,1,/Glove_Schematic/MCU_UART/LED_STATUS,matched
+R18,2,Net-(D2-A),matched
+R19,1,Net-(U5-V3),matched
+R19,2,V3v3,matched
+R20,1,Net-(U1-TXD0/IO1),matched
+R20,2,/Glove_Schematic/MCU_UART/TXD0_UART,matched
+R21,1,GNDREF,matched
+R21,2,Net-(U2-SDO/AD0),matched
+R22,1,V1v8,matched
+R22,2,GNDREF,matched
+SW1,1,/Glove_Schematic/MCU_UART/EN,matched
+SW1,2,GNDREF,matched
+SW2,1,/Glove_Schematic/MCU_UART/BOOT_N,matched
+SW2,2,GNDREF,matched
+SW3,1,/Glove_Schematic/MCU_UART/CAL_N,matched
+SW3,2,GNDREF,matched
+U1,1,GNDREF,matched
+U1,2,V3v3,matched
+U1,3,/Glove_Schematic/MCU_UART/EN,matched
+U1,4,/Glove_Schematic/Flex Input/FLEX5,matched
+U1,5,/Glove_Schematic/Flex Input/FLEX_WRIST,matched
+U1,6,/Glove_Schematic/Flex Input/FLEX1,matched
+U1,7,/Glove_Schematic/Flex Input/FLEX2,matched
+U1,8,/Glove_Schematic/Flex Input/FLEX3,matched
+U1,9,/Glove_Schematic/Flex Input/FLEX4,matched
+U1,10,unconnected-(U1-IO25-Pad10),matched
+U1,11,unconnected-(U1-IO26-Pad11),matched
+U1,12,unconnected-(U1-IO27-Pad12),matched
+U1,13,unconnected-(U1-IO14-Pad13),matched
+U1,14,unconnected-(U1-IO12-Pad14),matched
+U1,15,GNDREF,matched
+U1,16,unconnected-(U1-IO13-Pad16),matched
+U1,17,unconnected-(U1-NC-Pad17),matched
+U1,18,unconnected-(U1-NC-Pad18),matched
+U1,19,unconnected-(U1-NC-Pad19),matched
+U1,20,unconnected-(U1-NC-Pad20),matched
+U1,21,unconnected-(U1-NC-Pad21),matched
+U1,22,unconnected-(U1-NC-Pad22),matched
+U1,23,unconnected-(U1-IO15-Pad23),matched
+U1,24,/Glove_Schematic/MCU_UART/LED_STATUS,matched
+U1,25,/Glove_Schematic/MCU_UART/BOOT_N,matched
+U1,26,/Glove_Schematic/IMU_Shifters/IMU_INT,matched
+U1,27,/Glove_Schematic/MCU_UART/CAL_N,matched
+U1,28,unconnected-(U1-IO17-Pad28),matched
+U1,29,unconnected-(U1-IO5-Pad29),matched
+U1,30,unconnected-(U1-IO18-Pad30),matched
+U1,31,unconnected-(U1-IO19-Pad31),matched
+U1,32,unconnected-(U1-NC-Pad32),matched
+U1,33,/Glove_Schematic/IMU_Shifters/I2C_SDA,matched
+U1,34,/Glove_Schematic/MCU_UART/RXD0,matched
+U1,35,Net-(U1-TXD0/IO1),matched
+U1,36,/Glove_Schematic/IMU_Shifters/I2C_SCL,matched
+U1,37,unconnected-(U1-IO23-Pad37),matched
+U1,38,GNDREF,matched
+U1,39,GNDREF,matched
+U2,1,unconnected-(U2-NC-Pad1),matched
+U2,2,unconnected-(U2-NC-Pad2),matched
+U2,3,unconnected-(U2-NC-Pad3),matched
+U2,4,unconnected-(U2-NC-Pad4),matched
+U2,5,unconnected-(U2-NC-Pad5),matched
+U2,6,unconnected-(U2-NC-Pad6),matched
+U2,7,unconnected-(U2-AUX_CL-Pad7),matched
+U2,8,V1v8,matched
+U2,9,Net-(U2-SDO/AD0),matched
+U2,10,Net-(U2-REGOUT),matched
+U2,11,GNDREF,matched
+U2,12,/Glove_Schematic/IMU_Shifters/INT_L,matched
+U2,13,V1v8,matched
+U2,14,unconnected-(U2-NC-Pad14),matched
+U2,15,unconnected-(U2-NC-Pad15),matched
+U2,16,unconnected-(U2-NC-Pad16),matched
+U2,17,unconnected-(U2-NC-Pad17),matched
+U2,18,GNDREF,matched
+U2,19,unconnected-(U2-RESV-Pad19),matched
+U2,20,GNDREF,matched
+U2,21,unconnected-(U2-AUX_DA-Pad21),matched
+U2,22,V1v8,matched
+U2,23,/Glove_Schematic/IMU_Shifters/SCL_L,matched
+U2,24,/Glove_Schematic/IMU_Shifters/SDA_L,matched
+U3,1,V1v8,matched
+U3,2,V1v8,matched
+U3,3,unconnected-(U3-BYP-Pad3),matched
+U3,4,GNDREF,matched
+U3,5,V3v3,matched
+U3,6,unconnected-(U3-NC-Pad6),matched
+U3,7,unconnected-(U3-NC-Pad7),matched
+U3,8,V3v3,matched
+U4,1,/Glove_Schematic/Power/VBUS,matched
+U4,2,GNDREF,matched
+U4,3,/Glove_Schematic/Power/VBUS,matched
+U4,4,Net-(U4-CT),matched
+U4,5,unconnected-(U4-QOD-Pad5),matched
+U4,6,/Glove_Schematic/Power/VIN_LDO,matched
+U5,1,GNDREF,matched
+U5,2,/Glove_Schematic/MCU_UART/RXD0,matched
+U5,3,/Glove_Schematic/MCU_UART/TXD0_UART,matched
+U5,4,Net-(U5-V3),matched
+U5,5,/Glove_Schematic/Power/USB_DP,matched
+U5,6,/Glove_Schematic/Power/USB_DN,matched
+U5,7,unconnected-(U5-NC-Pad7),matched
+U5,8,unconnected-(U5-NC-Pad8),matched
+U5,9,unconnected-(U5-~{CTS}-Pad9),matched
+U5,10,unconnected-(U5-~{DSR}-Pad10),matched
+U5,11,unconnected-(U5-~{RI}-Pad11),matched
+U5,12,unconnected-(U5-~{DCD}-Pad12),matched
+U5,13,unconnected-(U5-~{DTR}-Pad13),matched
+U5,14,unconnected-(U5-~{RTS}-Pad14),matched
+U5,15,GNDREF,matched
+U5,16,V3v3,matched
+U6,1,/Glove_Schematic/Power/VIN_LDO,matched
+U6,2,GNDREF,matched
+U6,3,V3v3,matched
+U7,1,/Glove_Schematic/Power/USB_DN,matched
+U7,2,GNDREF,matched
+U7,3,/Glove_Schematic/Power/USB_DP,matched
+U7,4,/Glove_Schematic/Power/USB_DP,matched
+U7,5,/Glove_Schematic/Power/VBUS,matched
+U7,6,/Glove_Schematic/Power/USB_DN,matched
+U8,1,/Glove_Schematic/MCU_UART/EN,matched
+U8,2,V3v3,matched
+U8,3,GNDREF,matched

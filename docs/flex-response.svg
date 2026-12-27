@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 434" width="1160" height="434" role="img" aria-labelledby="title description">
+<title id="title">Flex input response at 3.3 V</title>
+<desc id="description">The 7 kilohm starting voltage is 2.084 volts. At 11 milliseconds the sensor changes to 150 kilohms, goes open or shorts. The resulting voltages settle near 0.244 volts, ground and 3.3 volts respectively. Data from the first, seventh and eighth LTspice sensor trials.</desc>
+<rect width="1160" height="434" rx="14" fill="#f6f9fa"/>
+<g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+<text x="38" y="45" font-size="27" font-weight="700" text-anchor="start" fill="#112d3d">Flex sensor response</text>
+<text x="1126" y="42" font-size="16" font-weight="500" text-anchor="end" fill="#506876">LTspice   /   Sensors   /   Trials 1, 7 and 8</text>
+<text x="38" y="78" font-size="15" font-weight="600" text-anchor="start" fill="#506876">ADC input (V)</text>
+<text x="180" y="78" font-size="15" font-weight="600" text-anchor="start" fill="#506876">Resistance changes at 11 ms</text>
+<rect x="84" y="100" width="817" height="252" fill="white"/>
+<line x1="84.0" y1="352.0" x2="901.0" y2="352.0" stroke="#d5e1e5" stroke-width="1" />
+<text x="66" y="358" font-size="16" font-weight="400" text-anchor="end" fill="#506876">0</text>
+<line x1="84.0" y1="280.0" x2="901.0" y2="280.0" stroke="#d5e1e5" stroke-width="1" />
+<text x="66" y="286" font-size="16" font-weight="400" text-anchor="end" fill="#506876">1</text>
+<line x1="84.0" y1="208.0" x2="901.0" y2="208.0" stroke="#d5e1e5" stroke-width="1" />
+<text x="66" y="214" font-size="16" font-weight="400" text-anchor="end" fill="#506876">2</text>
+<line x1="84.0" y1="136.0" x2="901.0" y2="136.0" stroke="#d5e1e5" stroke-width="1" />
+<text x="66" y="142" font-size="16" font-weight="400" text-anchor="end" fill="#506876">3</text>
+<line x1="84.0" y1="100.0" x2="84.0" y2="352.0" stroke="#e6ecee" stroke-width="1" />
+<text x="84" y="382" font-size="16" font-weight="400" text-anchor="middle" fill="#506876">9</text>
+<line x1="170.0" y1="100.0" x2="170.0" y2="352.0" stroke="#78939a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="170" y="382" font-size="16" font-weight="400" text-anchor="middle" fill="#506876">11</text>
+<line x1="299.0" y1="100.0" x2="299.0" y2="352.0" stroke="#e6ecee" stroke-width="1" />
+<text x="299" y="382" font-size="16" font-weight="400" text-anchor="middle" fill="#506876">14</text>
+<line x1="428.0" y1="100.0" x2="428.0" y2="352.0" stroke="#e6ecee" stroke-width="1" />
+<text x="428" y="382" font-size="16" font-weight="400" text-anchor="middle" fill="#506876">17</text>
+<line x1="557.0" y1="100.0" x2="557.0" y2="352.0" stroke="#e6ecee" stroke-width="1" />
+<text x="557" y="382" font-size="16" font-weight="400" text-anchor="middle" fill="#506876">20</text>
+<line x1="686.0" y1="100.0" x2="686.0" y2="352.0" stroke="#e6ecee" stroke-width="1" />
+<text x="686" y="382" font-size="16" font-weight="400" text-anchor="middle" fill="#506876">23</text>
+<line x1="815.0" y1="100.0" x2="815.0" y2="352.0" stroke="#e6ecee" stroke-width="1" />
+<text x="815" y="382" font-size="16" font-weight="400" text-anchor="middle" fill="#506876">26</text>
+<line x1="901.0" y1="100.0" x2="901.0" y2="352.0" stroke="#e6ecee" stroke-width="1" />
+<text x="901" y="382" font-size="16" font-weight="400" text-anchor="middle" fill="#506876">28</text>
+<text x="490" y="413" font-size="16" font-weight="600" text-anchor="middle" fill="#506876">Time (ms)</text>
+<polyline fill="none" points="169.99,201.94 170.07,106.78 170.11,119.16 170.14,112.14 170.16,115.68 170.20,113.70 170.24,114.88 170.29,114.08 170.38,114.70 170.46,114.19 170.55,114.61 170.64,114.27 170.72,114.54 170.81,114.32 170.89,114.50 170.98,114.35 901.00,114.42" stroke="#ac4c20" stroke-width="3.6" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<circle cx="901.00" cy="114.42" r="5" fill="#ac4c20" />
+<line x1="901.0" y1="114.4" x2="939.0" y2="114.4" stroke="#ac4c20" stroke-width="1.5" />
+<line x1="939.0" y1="114.4" x2="955.0" y2="114.4" stroke="#ac4c20" stroke-width="1.5" />
+<text x="968" y="111.4" font-size="18" font-weight="700" text-anchor="start" fill="#ac4c20">Short circuit</text>
+<text x="968" y="136.4" font-size="18" font-weight="500" text-anchor="start" fill="#112d3d">3.300 V</text>
+<polyline fill="none" points="169.99,201.94 176.06,218.46 181.99,232.97 188.27,246.60 194.81,259.14 201.60,270.60 208.74,281.12 216.22,290.68 224.13,299.40 232.39,307.18 241.07,314.12 250.28,320.31 260.08,325.79 270.57,330.61 281.75,334.78 293.79,338.36 306.86,341.42 318.04,343.48 330.17,345.26 343.33,346.78 357.69,348.05 373.34,349.08 390.80,349.92 432.94,351.08 479.81,351.63 546.72,351.90 901.00,352.00" stroke="#375da0" stroke-width="3.6" stroke-linejoin="round" stroke-dasharray="10 5"/>
+<circle cx="901.00" cy="352.00" r="5" fill="#375da0" />
+<line x1="901.0" y1="352.0" x2="939.0" y2="352.0" stroke="#375da0" stroke-width="1.5" />
+<line x1="939.0" y1="352.0" x2="955.0" y2="352.0" stroke="#375da0" stroke-width="1.5" />
+<text x="968" y="349" font-size="18" font-weight="700" text-anchor="start" fill="#375da0">Open circuit</text>
+<text x="968" y="374" font-size="18" font-weight="500" text-anchor="start" fill="#112d3d">≈ 0 V</text>
+<polyline fill="none" points="84.08,201.94 169.99,201.94 175.89,217.20 181.65,230.51 187.67,242.81 194.03,254.23 200.74,264.73 207.71,274.19 215.02,282.73 222.76,290.46 230.84,297.30 239.44,303.41 248.56,308.79 258.36,313.54 268.77,317.62 280.03,321.15 292.24,324.14 305.66,326.65 316.32,328.20 327.76,329.52 340.23,330.64 353.91,331.58 385.55,332.94 426.23,333.78 471.12,334.16 536.05,334.34 901.00,334.40" stroke="#00756c" stroke-width="3.6" stroke-linejoin="round" />
+<circle cx="901.00" cy="334.40" r="5" fill="#00756c" />
+<line x1="901.0" y1="334.4" x2="939.0" y2="275.0" stroke="#00756c" stroke-width="1.5" />
+<line x1="939.0" y1="275.0" x2="955.0" y2="275.0" stroke="#00756c" stroke-width="1.5" />
+<text x="968" y="272" font-size="18" font-weight="700" text-anchor="start" fill="#00756c">150 kΩ</text>
+<text x="968" y="297" font-size="18" font-weight="500" text-anchor="start" fill="#112d3d">0.244 V</text>
+<text x="125" y="163" font-size="15" font-weight="700" text-anchor="middle" fill="#00756c">7 kΩ</text>
+<text x="125" y="184" font-size="15" font-weight="500" text-anchor="middle" fill="#112d3d">2.084 V</text>
+</g></svg>

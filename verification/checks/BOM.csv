@@ -1,0 +1,69 @@
+﻿Reference,Value,Specification,Footprint,Sheet,Datasheet
+C1,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C2,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+C3,10uF,X7R 20% 10V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C4,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C5,10uF,X7R 20% 10V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+C6,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+C7,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+C8,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+C9,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+C10,10uF,X7R 20% 10V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C11,10uF,X7R 20% 10V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C12,4.7uF,X7R 20% 10V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C13,22uF,X7R 20% 10V,Capacitor_SMD:C_1206_3216Metric,/Glove_Schematic/Power/,
+C14,1uF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+C15,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Flex Input/,
+C16,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Flex Input/,
+C17,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Flex Input/,
+C18,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Flex Input/,
+C19,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Flex Input/,
+C20,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Flex Input/,
+C21,4.7uF,X7R 20% 10V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C22,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C23,2.2nF,C0G 5% 25V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/Power/,
+C24,100nF,X7R 10% 16V,Capacitor_SMD:C_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+D2,Green,,LED_SMD:LED_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+J3,USB4105-GF-A,,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,/Glove_Schematic/Power/,https://www.usb.org/sites/default/files/documents/usb_type-c.zip
+J4,Thumb,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,/Glove_Schematic/Flex Input/,
+J5,Index,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,/Glove_Schematic/Flex Input/,
+J6,Middle,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,/Glove_Schematic/Flex Input/,
+J7,Ring,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,/Glove_Schematic/Flex Input/,
+J8,Pinky,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,/Glove_Schematic/Flex Input/,
+J9,Wrist,,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,/Glove_Schematic/Flex Input/,
+Q1,DMG1012T,,Package_TO_SOT_SMD:SOT-523,/Glove_Schematic/IMU_Shifters/,https://www.diodes.com/assets/Datasheets/ds31783.pdf
+Q2,DMG1012T,,Package_TO_SOT_SMD:SOT-523,/Glove_Schematic/IMU_Shifters/,https://www.diodes.com/assets/Datasheets/ds31783.pdf
+Q3,DMG1012T,,Package_TO_SOT_SMD:SOT-523,/Glove_Schematic/IMU_Shifters/,https://www.diodes.com/assets/Datasheets/ds31783.pdf
+R1,10k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+R2,10k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+R3,5.1k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Power/,
+R4,5.1k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Power/,
+R5,10k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+R6,12k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Flex Input/,
+R7,12k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Flex Input/,
+R8,12k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Flex Input/,
+R9,12k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Flex Input/,
+R10,12k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Flex Input/,
+R11,12k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Flex Input/,
+R12,2.2k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+R13,2.2k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+R14,2.2k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+R15,2.2k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+R16,22k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+R17,22k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+R18,1k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+R19,0,Link,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+R20,499,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/MCU_UART/,
+R21,10k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/IMU_Shifters/,
+R22,1.5k,1%,Resistor_SMD:R_0805_2012Metric,/Glove_Schematic/Power/,
+SW1,RESET,,Button_Switch_THT:SW_PUSH_6mm,/Glove_Schematic/MCU_UART/,
+SW2,BOOT,,Button_Switch_THT:SW_PUSH_6mm,/Glove_Schematic/MCU_UART/,
+SW3,CAL,,Button_Switch_THT:SW_PUSH_6mm,/Glove_Schematic/MCU_UART/,
+U1,ESP32-WROOM-32E-N4,,RF_Module:ESP32-WROOM-32E,/Glove_Schematic/MCU_UART/,https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf
+U2,ICM-20948,,Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm,/Glove_Schematic/IMU_Shifters/,https://invensense.tdk.com/wp-content/uploads/2021/07/DS-000189-ICM-20948-v1.4.pdf
+U3,LT1962EMS8-1.8,,Package_SO:MSOP-8_3x3mm_P0.65mm,/Glove_Schematic/Power/,https://www.analog.com/media/en/technical-documentation/data-sheets/1962fb.pdf
+U4,TPS22917DBV,,Package_TO_SOT_SMD:SOT-23-6,/Glove_Schematic/Power/,http://www.ti.com/lit/ds/symlink/tps22917.pdf
+U5,CH340C,,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,/Glove_Schematic/MCU_UART/,https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf
+U6,LT1963AEST-3.3,,Package_TO_SOT_SMD:SOT-223-3_TabPin2,/Glove_Schematic/Power/,https://www.analog.com/media/en/technical-documentation/data-sheets/lt1963a.pdf
+U7,USBLC6-2SC6,,Package_TO_SOT_SMD:SOT-23-6,/Glove_Schematic/Power/,https://www.st.com/resource/en/datasheet/usblc6-2.pdf
+U8,MCP120T-315I/TT,,Package_TO_SOT_SMD:SOT-23,/Glove_Schematic/MCU_UART/,http://ww1.microchip.com/downloads/en/DeviceDoc/11184d.pdf
