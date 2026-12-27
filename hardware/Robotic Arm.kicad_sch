@@ -1,0 +1,263 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "31d63a44-2050-4a6c-94f9-c89625e4b0d0")
+	(paper "A4")
+	(title_block
+		(title "Robotic Arm  /  System overview")
+		(rev "B")
+		(comment 1 "Robotic Arm  /  System overview")
+	)
+	(lib_symbols)
+	(text "Robotic Arm  /  System overview"
+		(exclude_from_sim no)
+		(at 20.32 21.59 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "711c8e88-4c1f-4794-8327-c743ac9e58cb")
+	)
+	(text "Glove controller     /     Six flex inputs and a nine-axis IMU feed an ESP32. USB-C provides 5 V power and a serial programming port."
+		(exclude_from_sim no)
+		(at 20.32 31.75 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+			)
+			(justify left)
+		)
+		(uuid "59a8bd8d-77a3-483c-9755-27a920ae67c7")
+	)
+	(sheet
+		(at 57.15 62.23)
+		(size 38.1 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cb3eb873-530f-4f19-a1f5-22f8c05bc5b2")
+		(property "Sheetname" "Glove_Schematic"
+			(at 57.15 61.5184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "glove_schematic.kicad_sch"
+			(at 57.15 98.3746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 63.5)
+		(size 44.45 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f56b0174-a0f6-40ef-afcf-10a19b4aa76a")
+		(property "Sheetname" "Arm_Schematic"
+			(at 157.48 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "arm_schematic.kicad_sch"
+			(at 157.48 100.9146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "02    Glove controller"
+		(exclude_from_sim no)
+		(at 57.15 110.49 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a532170b-67d0-45c1-8263-f6f2cb8dcc11")
+	)
+	(text "03    Flex sensors and ADC filters"
+		(exclude_from_sim no)
+		(at 57.15 119.38 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "047134a8-0d58-4a1d-b44a-0a70b529b2e8")
+	)
+	(text "04    Motion sensor and level shifters"
+		(exclude_from_sim no)
+		(at 57.15 125.73 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "51606ef2-ff2b-4e3a-afdc-0121f99281da")
+	)
+	(text "05    ESP32 and USB serial"
+		(exclude_from_sim no)
+		(at 57.15 132.08 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "9e627887-0ac9-4e67-a5e2-f8002dfa51ac")
+	)
+	(text "06    USB-C and voltage regulators"
+		(exclude_from_sim no)
+		(at 57.15 138.43 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "91dbcd05-b825-45da-9389-d42ffd1cc9dd")
+	)
+	(text "07    Arm receiver"
+		(exclude_from_sim no)
+		(at 157.48 110.49 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "99f675f9-1fdb-4c11-8c2f-d389e8df84fc")
+	)
+	(text "Reserved sheet. No receiver, motor drivers"
+		(exclude_from_sim no)
+		(at 157.48 119.38 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "7534526c-c619-4f4e-bae2-2af582a2282e")
+	)
+	(text "or actuator supply are defined here."
+		(exclude_from_sim no)
+		(at 157.48 125.73 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "f5186266-8aee-4e60-84e8-4b3196625797")
+	)
+	(text "This sheet has no electrical connection to the glove."
+		(exclude_from_sim no)
+		(at 157.48 138.43 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "76fb4056-0c57-4558-87e7-deae7883d91a")
+	)
+	(text "Prototype notes"
+		(exclude_from_sim no)
+		(at 20.32 160.02 0)
+		(effects
+			(font
+				(size 1.52 1.52)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ab27a0cc-cb03-40aa-aa66-d1b592d496d6")
+	)
+	(text "Use a protected 5 V source with at least 1.5 A available. The glove does not negotiate current."
+		(exclude_from_sim no)
+		(at 20.32 167.64 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "4a1a8662-51b2-40b2-9e20-8bec25a7ae48")
+	)
+	(text "Verify sensor resistance, rail startup, bus timing and temperature on hardware before wearing the glove."
+		(exclude_from_sim no)
+		(at 20.32 173.99 0)
+		(effects
+			(font
+				(size 1.19 1.19)
+			)
+			(justify left)
+		)
+		(uuid "e41b76ce-8739-4a7a-ae1e-e4324dd7ee1a")
+	)
+)

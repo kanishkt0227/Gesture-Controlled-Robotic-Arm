@@ -1,0 +1,16 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.svg text eol=lf
+*.kicad_sch -text diff
+*.kicad_pro -text diff
+*.kicad_pcb -text diff
+*.cir -text diff
+*.log -text diff
+*.xml -text diff
+*.plt -text diff
+*.rpt -text diff
+*.csv -text diff
+*.pdf binary
+*.raw binary
+*.zip binary

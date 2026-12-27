@@ -1,0 +1,39 @@
+# KiCad's machine-specific state, temporary locks and local history
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+*.kicad_sch.lck
+*.kicad_pcb.lck
+*.lck
+*.bak
+*.tmp
+*.kicad_dru~
+*.kicad_pcb~
+*.kicad_sch~
+*-backups/
+.history/
+_autosave-*
+~$*
+fp-info-cache
+*.net
+
+# LTspice generates these locally. The checked-in .raw and .log files are intentional.
+*.op.raw
+*.db
+*.fft
+*.net.raw
+*.log.raw
+
+# Rebuilt checks and local exports
+build/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+.vscode/
+.idea/

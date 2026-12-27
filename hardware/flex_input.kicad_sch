@@ -1,0 +1,3806 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "173cd78a-7427-4163-a777-9aab9ae3300e")
+	(paper "A4")
+	(title_block
+		(title "Hand sensors  /  Six ADC1 channels")
+		(rev "B")
+		(comment 1 "Robotic Arm  /  Glove controller")
+	)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GNDREF"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDREF"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDREF_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905)
+						(xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54)
+						(xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27)
+						(xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27)
+						(xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDREF_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Hand sensors  /  Six ADC1 channels"
+		(exclude_from_sim no)
+		(at 20.32 21.59 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "0f66b10b-cd2b-4ca6-93d9-dbcfdff0cd11")
+	)
+	(text "Passive two-wire flex sensors connect between pins 1 and 2. Pin 3 is a ground return. Fit the filter capacitors close to U1."
+		(exclude_from_sim no)
+		(at 20.32 29.21 0)
+		(effects
+			(font
+				(size 1.23 1.23)
+			)
+			(justify left)
+		)
+		(uuid "996162ba-fada-4bca-be51-f81896c47aab")
+	)
+	(text "01   Thumb    /    GPIO34"
+		(exclude_from_sim no)
+		(at 26.67 39.37 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4c9c6428-4df5-42ec-b0f6-5e1442ecf303")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 111.76 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c8d504d-f327-4a33-8aeb-0c34e472e604")
+		(property "Reference" "J4"
+			(at 115.57 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Thumb"
+			(at 115.57 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 111.76 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 111.76 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e7bf456d-96fd-41e2-8f7a-999b6c0673de")
+		)
+		(pin "3"
+			(uuid "25183ac3-7d5a-4b8c-8517-70ee46e7f104")
+		)
+		(pin "1"
+			(uuid "ffc1de9d-4a24-4037-a3af-2832fcfabf29")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "V3v3"
+		(shape input)
+		(at 106.68 46.99 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "42da637c-4758-4104-b9d6-b84a20c61800")
+	)
+	(hierarchical_label "FLEX1"
+		(shape output)
+		(at 31.75 49.53 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "99b16cfa-d39d-411b-bb4c-6afed62caeaa")
+	)
+	(wire
+		(pts
+			(xy 31.75 49.53)
+			(xy 48.26 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa04e51e-fb3c-45fd-b06e-5cc22214114d")
+	)
+	(wire
+		(pts
+			(xy 48.26 49.53)
+			(xy 76.2 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dac51d4d-347c-4b6b-8343-75ecfa1e0c5b")
+	)
+	(wire
+		(pts
+			(xy 76.2 49.53)
+			(xy 106.68 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c5714c3-5dd0-4afc-a9bf-c0398a10cb54")
+	)
+	(wire
+		(pts
+			(xy 106.68 52.07)
+			(xy 93.98 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71d98b14-25e8-4492-b66c-4fbe6bc006f6")
+	)
+	(wire
+		(pts
+			(xy 93.98 52.07)
+			(xy 93.98 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eac62a53-6f54-4865-aeb9-f96715edf10e")
+	)
+	(wire
+		(pts
+			(xy 93.98 67.31)
+			(xy 76.2 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97d2366c-4c76-457f-b628-f925d885c421")
+	)
+	(wire
+		(pts
+			(xy 76.2 67.31)
+			(xy 48.26 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13966da2-cb3e-4b00-8c66-7c18e0a58211")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 48.26 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3366c76-e328-4278-b8d5-b391b49628d5")
+		(property "Reference" "C15"
+			(at 50.8 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 50.8 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 48.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 48.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specification" "X7R 10% 16V"
+			(at 48.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14b0c06c-ca19-4ab0-8a02-814cb425dee6")
+		)
+		(pin "2"
+			(uuid "1e82feb8-5828-4791-b7b9-8ddd3f5ca92d")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 76.2 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b47df97f-8532-4125-a448-89c10d32edba")
+		(property "Reference" "R6"
+			(at 78.74 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12k"
+			(at 78.74 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 76.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 76.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 76.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3d6458c-a64d-4ed0-9f9e-231811990739")
+		)
+		(pin "2"
+			(uuid "a9504122-6a95-442a-9870-82a4f1cc631d")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 48.26 49.53)
+			(xy 48.26 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b4df083-4435-45f8-be5c-55c6cecb7ffc")
+	)
+	(wire
+		(pts
+			(xy 48.26 63.5)
+			(xy 48.26 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac6df61-e766-4439-bc8e-49d1737914ed")
+	)
+	(wire
+		(pts
+			(xy 76.2 49.53)
+			(xy 76.2 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "002fbaec-6046-467d-b769-977ee4a68fc5")
+	)
+	(wire
+		(pts
+			(xy 76.2 63.5)
+			(xy 76.2 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66f60fcb-3692-4ffa-9d7c-5693a55fd288")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 76.2 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c70aec6a-9e18-4aa7-9e5e-3bba8b9ac24f")
+		(property "Reference" "#PWR0101"
+			(at 76.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 76.2 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 76.2 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1c2cc96-4db9-454d-a89b-969603851277")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "02   Index    /    GPIO35"
+		(exclude_from_sim no)
+		(at 153.67 39.37 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "04311309-c2f5-4b0d-b447-23f85d9df217")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 238.76 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9842ed3-3675-41cc-9ea2-652b8aaf6ac3")
+		(property "Reference" "J5"
+			(at 242.57 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Index"
+			(at 242.57 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 238.76 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 238.76 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d85f3b6d-176f-4398-aeb5-1086c102b7c7")
+		)
+		(pin "1"
+			(uuid "3cebb896-f3a0-47fd-a06d-8a51c488d30f")
+		)
+		(pin "3"
+			(uuid "421b8ae4-f0f2-4cf3-a5a2-e23e24016f48")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "V3v3"
+		(shape input)
+		(at 233.68 46.99 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "04fd471b-1466-4d8f-88fa-2f057893e104")
+	)
+	(hierarchical_label "FLEX2"
+		(shape output)
+		(at 158.75 49.53 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "db1be578-287f-4934-b931-fd426d3bec3d")
+	)
+	(wire
+		(pts
+			(xy 158.75 49.53)
+			(xy 175.26 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "291b5e2a-c976-4b5b-8fb3-d34949cb42e5")
+	)
+	(wire
+		(pts
+			(xy 175.26 49.53)
+			(xy 203.2 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0800e81-55af-4174-90ba-42658ff39a75")
+	)
+	(wire
+		(pts
+			(xy 203.2 49.53)
+			(xy 233.68 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e131f4d-d9f8-4bfe-a20b-40e16f1705f6")
+	)
+	(wire
+		(pts
+			(xy 233.68 52.07)
+			(xy 220.98 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6a20c92-9440-4f3d-bd76-b9b47b6cfadf")
+	)
+	(wire
+		(pts
+			(xy 220.98 52.07)
+			(xy 220.98 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb58dae8-6d27-4c1b-88eb-2a53aa45efeb")
+	)
+	(wire
+		(pts
+			(xy 220.98 67.31)
+			(xy 203.2 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0073d355-5be1-434d-8a82-005d8773d1f5")
+	)
+	(wire
+		(pts
+			(xy 203.2 67.31)
+			(xy 175.26 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17d59c9c-c1c2-498c-a1e9-b0008e6039ab")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 175.26 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72d6cd43-8376-4555-bfb9-860282aa5b2a")
+		(property "Reference" "C16"
+			(at 177.8 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 177.8 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 175.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 175.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specification" "X7R 10% 16V"
+			(at 175.26 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2981c06c-bbff-4732-a0ad-50df9e1ce065")
+		)
+		(pin "2"
+			(uuid "3f19021d-99dd-48c7-8c1b-3f2d58f0a32e")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 203.2 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4eafbe28-1508-44d8-9efd-5604d9785ac5")
+		(property "Reference" "R7"
+			(at 205.74 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12k"
+			(at 205.74 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 203.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 203.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 203.2 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07073c24-ecfd-431d-b259-53fc5aad04af")
+		)
+		(pin "2"
+			(uuid "42d486eb-e94d-4c7e-89fb-44f7dc5952d9")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 175.26 49.53)
+			(xy 175.26 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6412850-fe43-45e7-9a67-0b7ed8ca928b")
+	)
+	(wire
+		(pts
+			(xy 175.26 63.5)
+			(xy 175.26 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "018746b1-f42e-4a1c-9742-2d1be73c7f28")
+	)
+	(wire
+		(pts
+			(xy 203.2 49.53)
+			(xy 203.2 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6efe1d79-aa70-4705-9e14-6b6694f50201")
+	)
+	(wire
+		(pts
+			(xy 203.2 63.5)
+			(xy 203.2 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fb13f01-173c-4b24-85a8-cd40c0d92cff")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 203.2 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ebb191d-826d-4114-b1ab-ed238254504e")
+		(property "Reference" "#PWR0102"
+			(at 203.2 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 203.2 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 203.2 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d48e08f-9f3a-428f-b7dd-958eb0495d38")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "03   Middle    /    GPIO32"
+		(exclude_from_sim no)
+		(at 26.67 85.09 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "a3cbac33-992f-4013-b26a-2da4df658ade")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 111.76 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05fd19e2-0657-4b82-b0dd-24a5ce88eec7")
+		(property "Reference" "J6"
+			(at 115.57 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Middle"
+			(at 115.57 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 111.76 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 111.76 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "e52a1bcb-896d-436e-8315-c05cb314e12c")
+		)
+		(pin "1"
+			(uuid "5d267e93-fd0b-4a61-a29b-2236ff08b93e")
+		)
+		(pin "2"
+			(uuid "b96747b0-9c17-43f6-9afc-858fdd90ec39")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "V3v3"
+		(shape input)
+		(at 106.68 92.71 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "983bc139-cbc2-44c0-ae78-ea5ab2ddc6c2")
+	)
+	(hierarchical_label "FLEX3"
+		(shape output)
+		(at 31.75 95.25 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "6b56f6f0-0184-4bfc-9ea3-6eb670e60c1c")
+	)
+	(wire
+		(pts
+			(xy 31.75 95.25)
+			(xy 48.26 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9f486cf-3194-4965-91ef-323839a0bdc9")
+	)
+	(wire
+		(pts
+			(xy 48.26 95.25)
+			(xy 76.2 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0e20bf7-5d1f-410e-a314-6478ed9c3199")
+	)
+	(wire
+		(pts
+			(xy 76.2 95.25)
+			(xy 106.68 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87238efd-e0a6-4135-9476-4da27bacdb99")
+	)
+	(wire
+		(pts
+			(xy 106.68 97.79)
+			(xy 93.98 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed308138-29e3-4561-b3c2-9f5b1697ac2e")
+	)
+	(wire
+		(pts
+			(xy 93.98 97.79)
+			(xy 93.98 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dd67a09-192c-46a2-b4f6-83988c0a0dd0")
+	)
+	(wire
+		(pts
+			(xy 93.98 113.03)
+			(xy 76.2 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "688f36da-be24-416b-8262-03888c28f92b")
+	)
+	(wire
+		(pts
+			(xy 76.2 113.03)
+			(xy 48.26 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdd44b16-5867-4c35-ab3e-0375b83b6db6")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 48.26 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7b63fc1d-5900-48d4-9698-03255198f1ca")
+		(property "Reference" "C17"
+			(at 50.8 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 50.8 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 48.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 48.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specification" "X7R 10% 16V"
+			(at 48.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f886abc-c98a-4b3d-9d52-189f333b8dc0")
+		)
+		(pin "2"
+			(uuid "a5ac3b47-767a-4c1d-bc85-1d09c07ecc0f")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 76.2 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "acdf9411-d6df-4f9e-a696-451944cbbb36")
+		(property "Reference" "R8"
+			(at 78.74 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12k"
+			(at 78.74 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 76.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 76.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 76.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a6ec5ed-d2f7-4b91-a035-db45ed0d0600")
+		)
+		(pin "2"
+			(uuid "50af44f9-d391-4367-ba56-f9e730d4b42e")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 48.26 95.25)
+			(xy 48.26 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66effe43-3b36-420d-aaeb-9535f89983ff")
+	)
+	(wire
+		(pts
+			(xy 48.26 109.22)
+			(xy 48.26 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bd9b899-97ac-4269-9f1a-fa79bcc5e55b")
+	)
+	(wire
+		(pts
+			(xy 76.2 95.25)
+			(xy 76.2 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e9f6615-fb5f-4b66-a895-47aa116f6418")
+	)
+	(wire
+		(pts
+			(xy 76.2 109.22)
+			(xy 76.2 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fd30fcf-2c67-4348-977d-1f19d4c3fe69")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 76.2 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ce6b47e-8a26-49ea-bbb6-08d24e43797e")
+		(property "Reference" "#PWR0103"
+			(at 76.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 76.2 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 76.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa4471e1-ef6e-4008-ae98-1b8ed379ecdd")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "04   Ring    /    GPIO33"
+		(exclude_from_sim no)
+		(at 153.67 85.09 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "75db22c9-636a-4a10-9586-12c72ac3d297")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 238.76 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e875112e-d168-4ae9-9cbd-69c1dcfb703c")
+		(property "Reference" "J7"
+			(at 242.57 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Ring"
+			(at 242.57 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 238.76 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 238.76 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf13678c-fb29-425c-8b4c-c029983f63b1")
+		)
+		(pin "2"
+			(uuid "0e9df9e8-7c9f-47d6-bfa3-026369ef10d6")
+		)
+		(pin "3"
+			(uuid "043eddfb-0638-48c9-b8f9-374a86b523b9")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "V3v3"
+		(shape input)
+		(at 233.68 92.71 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "7ee1de5f-9a27-418a-811b-662d91e092ce")
+	)
+	(hierarchical_label "FLEX4"
+		(shape output)
+		(at 158.75 95.25 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "8cb3d8e6-fa60-4737-9f4f-10f6698dee2d")
+	)
+	(wire
+		(pts
+			(xy 158.75 95.25)
+			(xy 175.26 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ef0921a-0fe0-4d66-a8bc-7e06fd9ed95c")
+	)
+	(wire
+		(pts
+			(xy 175.26 95.25)
+			(xy 203.2 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cee5e5a-38a4-4571-ba85-358e33644a09")
+	)
+	(wire
+		(pts
+			(xy 203.2 95.25)
+			(xy 233.68 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a38c326b-1dec-4c60-af72-63adbc5d8d4d")
+	)
+	(wire
+		(pts
+			(xy 233.68 97.79)
+			(xy 220.98 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65f9f6a2-f4a4-4a0b-aee2-0c1f857543ae")
+	)
+	(wire
+		(pts
+			(xy 220.98 97.79)
+			(xy 220.98 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf8a955-228e-4326-8c8b-8e0f18949f35")
+	)
+	(wire
+		(pts
+			(xy 220.98 113.03)
+			(xy 203.2 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "418ae6d1-896c-48dc-980c-282ee82dfbde")
+	)
+	(wire
+		(pts
+			(xy 203.2 113.03)
+			(xy 175.26 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c31493cd-0021-4c9b-a27d-4aefe4dfff71")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 175.26 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "025099bd-3cde-4f2e-8800-915f2f8cf7f7")
+		(property "Reference" "C18"
+			(at 177.8 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 177.8 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 175.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 175.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specification" "X7R 10% 16V"
+			(at 175.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6876aed5-5594-4aa2-a691-50af4f6857b0")
+		)
+		(pin "2"
+			(uuid "5d83eecd-b92d-4b5d-9363-3d4ecc4f76fe")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 203.2 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3010c58c-c727-4cb8-b66e-c29f5078356a")
+		(property "Reference" "R9"
+			(at 205.74 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12k"
+			(at 205.74 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 203.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 203.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 203.2 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e885efce-4c26-45c4-881f-16c3b8157ea1")
+		)
+		(pin "2"
+			(uuid "5c2a8936-7d94-4c41-9cba-bd9169561f29")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 175.26 95.25)
+			(xy 175.26 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "855f48e9-e217-4034-9e04-4f39e364d1e7")
+	)
+	(wire
+		(pts
+			(xy 175.26 109.22)
+			(xy 175.26 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fb46248-012b-447b-9c6f-833b26bdf630")
+	)
+	(wire
+		(pts
+			(xy 203.2 95.25)
+			(xy 203.2 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6e8b43b-69f7-485a-a7ba-b489be0129c2")
+	)
+	(wire
+		(pts
+			(xy 203.2 109.22)
+			(xy 203.2 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05ce2fef-2d1b-4e0d-a3bf-65bf54337832")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 203.2 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "410e89b9-5691-4ce8-b2f8-b5adf1c96e89")
+		(property "Reference" "#PWR0104"
+			(at 203.2 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 203.2 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 203.2 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "426ff648-cfcd-49ca-85d7-0600d9b007a3")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "05   Pinky    /    GPIO36"
+		(exclude_from_sim no)
+		(at 26.67 130.81 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d9dd9527-5173-4211-b3ee-e0ba9e8f164d")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 111.76 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6a70617-4ba1-499a-8f0b-a01cd6a89886")
+		(property "Reference" "J8"
+			(at 115.57 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Pinky"
+			(at 115.57 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 111.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 111.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "01356cef-ca86-464a-82e6-a07a94f5170f")
+		)
+		(pin "1"
+			(uuid "5b5be96c-b85c-4817-83a5-6d933390628d")
+		)
+		(pin "3"
+			(uuid "523fe67b-1826-411a-b8dc-02096a035bcc")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "V3v3"
+		(shape input)
+		(at 106.68 138.43 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "bee82114-4757-4fb3-b15f-00ba3aea90c1")
+	)
+	(hierarchical_label "FLEX5"
+		(shape output)
+		(at 31.75 140.97 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "a9d35aec-16fc-4094-825a-5529f7110cc0")
+	)
+	(wire
+		(pts
+			(xy 31.75 140.97)
+			(xy 48.26 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e42d40cc-8c71-4b2c-81be-c7859dcff878")
+	)
+	(wire
+		(pts
+			(xy 48.26 140.97)
+			(xy 76.2 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef0c3bf0-350c-4250-b7cc-fcb0b597d297")
+	)
+	(wire
+		(pts
+			(xy 76.2 140.97)
+			(xy 106.68 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69c8bd00-0e23-452c-93d0-5bdb3763dc63")
+	)
+	(wire
+		(pts
+			(xy 106.68 143.51)
+			(xy 93.98 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eea631e3-a934-4994-b77c-e870120ca26c")
+	)
+	(wire
+		(pts
+			(xy 93.98 143.51)
+			(xy 93.98 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5b6f1f0-1b47-44e5-9d7c-b307616431c8")
+	)
+	(wire
+		(pts
+			(xy 93.98 158.75)
+			(xy 76.2 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd760da-2c60-4f88-9b06-d7e1667337e7")
+	)
+	(wire
+		(pts
+			(xy 76.2 158.75)
+			(xy 48.26 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dc3c21c-7110-404e-9574-4e2422b49467")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 48.26 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "557f27c6-3e00-4c44-8785-4be8dacfd2b6")
+		(property "Reference" "C19"
+			(at 50.8 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 50.8 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 48.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 48.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specification" "X7R 10% 16V"
+			(at 48.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f8bce50-ae52-4a8b-a13c-c0c0f690ce72")
+		)
+		(pin "2"
+			(uuid "41e3d598-8f36-417d-b2cb-8f21f4fc3425")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 76.2 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b49aff7-1cee-441e-bfbb-40706d660113")
+		(property "Reference" "R10"
+			(at 78.74 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12k"
+			(at 78.74 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 76.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 76.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 76.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e277bf09-304a-4d37-80ee-0553c49b2548")
+		)
+		(pin "2"
+			(uuid "2d4edf73-fea6-41b8-913e-752c1803a0c8")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 48.26 140.97)
+			(xy 48.26 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce72a769-6a70-442c-b608-a02d8b5f7b27")
+	)
+	(wire
+		(pts
+			(xy 48.26 154.94)
+			(xy 48.26 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1e9d45-d1a4-4011-b4c0-545e95423b68")
+	)
+	(wire
+		(pts
+			(xy 76.2 140.97)
+			(xy 76.2 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f37cf217-1d54-4cc0-86aa-7e4560136910")
+	)
+	(wire
+		(pts
+			(xy 76.2 154.94)
+			(xy 76.2 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57efd469-8f2b-4708-b4c7-eb37f433ece5")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 76.2 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "508d78c8-bb08-4f3b-a1f5-61bc28b82914")
+		(property "Reference" "#PWR0105"
+			(at 76.2 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 76.2 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 76.2 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73bae8f5-986b-4138-b7ec-948ed8c84475")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "06   Wrist    /    GPIO39"
+		(exclude_from_sim no)
+		(at 153.67 130.81 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7bca8fcb-a6ab-45a1-afd9-dfaf8ebb990b")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 238.76 140.97 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23f6e45c-cacf-46b7-90d3-870c0b3a0620")
+		(property "Reference" "J9"
+			(at 242.57 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Wrist"
+			(at 242.57 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 238.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 238.76 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "71f95cb2-00e9-466a-8dd5-2f0b21664c4b")
+		)
+		(pin "2"
+			(uuid "b6df1697-3960-49f6-a82d-f02ebb6a9f1f")
+		)
+		(pin "1"
+			(uuid "c5acab45-6728-4777-80f8-68dfe5cb43e2")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "V3v3"
+		(shape input)
+		(at 233.68 138.43 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "f0751b3e-de09-4483-b919-099335bea3d2")
+	)
+	(hierarchical_label "FLEX_WRIST"
+		(shape output)
+		(at 158.75 140.97 180)
+		(effects
+			(font
+				(size 1.16 1.16)
+			)
+			(justify right)
+		)
+		(uuid "0ee58574-342a-4e1c-a287-97855f54e312")
+	)
+	(wire
+		(pts
+			(xy 158.75 140.97)
+			(xy 175.26 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d257367-f4a9-41dc-a1a7-3ad69e8619ee")
+	)
+	(wire
+		(pts
+			(xy 175.26 140.97)
+			(xy 203.2 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "306fd135-8382-41f5-becc-b5228bae26f6")
+	)
+	(wire
+		(pts
+			(xy 203.2 140.97)
+			(xy 233.68 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ddedee4-73eb-4905-97e1-71d1f8f3fb85")
+	)
+	(wire
+		(pts
+			(xy 233.68 143.51)
+			(xy 220.98 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3658e33-6a64-4799-a93e-ea14a928a1b8")
+	)
+	(wire
+		(pts
+			(xy 220.98 143.51)
+			(xy 220.98 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a3d0441-5928-4854-a6cc-3e89c8edb3be")
+	)
+	(wire
+		(pts
+			(xy 220.98 158.75)
+			(xy 203.2 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e978eb5-55bf-4254-b2bc-62e4624c1e73")
+	)
+	(wire
+		(pts
+			(xy 203.2 158.75)
+			(xy 175.26 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07112c4e-3644-4e7d-a94d-0f76d19e117f")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 175.26 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41a81770-a149-445f-a0da-304a8ab0fea9")
+		(property "Reference" "C20"
+			(at 177.8 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 177.8 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 175.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 175.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specification" "X7R 10% 16V"
+			(at 175.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6c10100-c6a8-480f-86f5-aa5caf3d1e9b")
+		)
+		(pin "2"
+			(uuid "e5990d9e-8380-406f-8ddf-90b97e9d93c0")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 203.2 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9fe91a0-bda4-4998-99d2-deb67b59aa4b")
+		(property "Reference" "R11"
+			(at 205.74 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12k"
+			(at 205.74 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 203.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 203.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 203.2 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d559212c-2312-4517-a98c-f59e8377ecee")
+		)
+		(pin "2"
+			(uuid "38395236-456b-4d82-ba74-b22389f191ca")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 175.26 140.97)
+			(xy 175.26 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18917c5d-4086-4917-bf40-4bbe5a217f32")
+	)
+	(wire
+		(pts
+			(xy 175.26 154.94)
+			(xy 175.26 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fd288ab-b605-4cf9-9d22-3b446e466d1d")
+	)
+	(wire
+		(pts
+			(xy 203.2 140.97)
+			(xy 203.2 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09bf9f93-1331-4b31-b924-a24516c29021")
+	)
+	(wire
+		(pts
+			(xy 203.2 154.94)
+			(xy 203.2 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c88bb163-3c3d-4ed8-b0e6-fae5e024a660")
+	)
+	(symbol
+		(lib_id "power:GNDREF")
+		(at 203.2 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a8af223-ef42-4427-8fb9-853862f325f4")
+		(property "Reference" "#PWR0106"
+			(at 203.2 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Value" "GNDREF"
+			(at 203.2 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.16 1.16)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 203.2 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3a61db5-5856-4d0f-996d-a64d8bccc0ee")
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2/6e12690b-e53c-4e9d-9532-0c25d0747bf7"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "R6 to R11   /   1% starting values for a 7 to 150 kOhm sensor envelope. Verify flat and bent resistance before assembly."
+		(exclude_from_sim no)
+		(at 20.32 172.72 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "2a0c9f27-39e2-437d-b3b2-cbb30b2a7ac7")
+	)
+	(text "Voltage falls as resistance rises. Use ADC attenuation setting 3. Calibrate each sensor and flag opens and shorts."
+		(exclude_from_sim no)
+		(at 20.32 179.07 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "f45f53a6-914d-466d-b0d0-b8ac61166712")
+	)
+	(junction
+		(at 48.26 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c0cc2602-06cd-438f-8d7f-c89b49961850")
+	)
+	(junction
+		(at 76.2 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6191967-062e-4f61-928b-e9b49a677063")
+	)
+	(junction
+		(at 76.2 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "269b8e74-24a2-4fcd-a3cb-fc1f2ac0b548")
+	)
+	(junction
+		(at 175.26 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82340e04-4915-4951-8864-cc684c3bf688")
+	)
+	(junction
+		(at 203.2 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f2d06d2-3fa7-499b-8316-e2e88ee62005")
+	)
+	(junction
+		(at 203.2 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7c3ece2-9c81-48e0-87eb-e97e569d139c")
+	)
+	(junction
+		(at 48.26 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f7a60e4-8661-416f-ad2f-d6fe1a4c1906")
+	)
+	(junction
+		(at 76.2 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdab6ba8-c008-4649-8364-960bcc43a6b2")
+	)
+	(junction
+		(at 76.2 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a164da9-1a02-4122-a4a5-42b3d9154169")
+	)
+	(junction
+		(at 175.26 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef921f8c-4353-4109-bd68-8ccfdbd84f84")
+	)
+	(junction
+		(at 203.2 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b479f1b-14a7-4a9c-b52a-1e01864f0c03")
+	)
+	(junction
+		(at 203.2 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69eda5a4-ab62-411d-9510-0d0833d1ce41")
+	)
+	(junction
+		(at 48.26 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fc59213-6d61-4bfc-b453-f7d7ba8c430e")
+	)
+	(junction
+		(at 76.2 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91d5193f-f2b6-45f9-ae42-4ebcaa2f2a84")
+	)
+	(junction
+		(at 76.2 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a173cdee-9072-4e9b-87a2-c06204313c0b")
+	)
+	(junction
+		(at 175.26 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aadebe51-8694-4b72-82c2-4ff31e5bb8c2")
+	)
+	(junction
+		(at 203.2 140.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b89f3d1-e6e6-42c3-8b30-64b04c095db2")
+	)
+	(junction
+		(at 203.2 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa8c27a3-f858-4f2a-aead-88f0444e2f4c")
+	)
+)

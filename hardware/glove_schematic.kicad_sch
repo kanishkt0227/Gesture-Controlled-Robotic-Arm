@@ -1,0 +1,606 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e807a836-b1a2-406c-a459-a072def2f40b")
+	(paper "A4")
+	(title_block
+		(title "Glove controller  /  Signal routing")
+		(rev "B")
+		(comment 1 "Robotic Arm  /  Glove controller")
+	)
+	(lib_symbols)
+	(text "Glove controller  /  Signal routing"
+		(exclude_from_sim no)
+		(at 20.32 21.59 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "817280c7-357e-4a59-8587-95e582f315de")
+	)
+	(text "All six analog channels use ADC1. USB carries power and data. The ESP32 communicates with the motion sensor through three level shifters."
+		(exclude_from_sim no)
+		(at 20.32 30.48 0)
+		(effects
+			(font
+				(size 1.23 1.23)
+			)
+			(justify left)
+		)
+		(uuid "80890bfe-4998-42f0-9948-4d6aaed1ca8c")
+	)
+	(text "V3v3, V1v8 and GNDREF are shared across the glove sheets. Keep the receiver power and motor currents separate."
+		(exclude_from_sim no)
+		(at 20.32 36.83 0)
+		(effects
+			(font
+				(size 1.23 1.23)
+			)
+			(justify left)
+		)
+		(uuid "8df4142a-6dc4-4105-9c39-fa9063aeecfc")
+	)
+	(sheet
+		(at 31.75 58.42)
+		(size 57.15 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "182b3a13-cce0-4c7a-b282-c65016398497")
+		(property "Sheetname" "Power"
+			(at 31.75 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 31.75 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 88.9 68.58 0)
+			(uuid "bc494be7-64c4-4d44-96bd-2a01860b4695")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 88.9 76.2 0)
+			(uuid "b3599cd4-9215-4136-8705-45672ccb5447")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 31.75 101.6)
+		(size 57.15 54.61)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6e12690b-e53c-4e9d-9532-0c25d0747bf7")
+		(property "Sheetname" "Flex Input"
+			(at 31.75 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "flex_input.kicad_sch"
+			(at 31.75 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FLEX1" output
+			(at 88.9 110.49 0)
+			(uuid "4afef0ae-3870-4d82-8be3-641e5ca143d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLEX2" output
+			(at 88.9 118.11 0)
+			(uuid "434c9c25-ac88-46cc-8b20-b7b2dbd93d48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLEX3" output
+			(at 88.9 125.73 0)
+			(uuid "389d77be-cddf-4c02-a1d5-55791ea1d8b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLEX4" output
+			(at 88.9 133.35 0)
+			(uuid "19b9147c-973f-4e4e-a249-d4bba2ddae33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLEX5" output
+			(at 88.9 140.97 0)
+			(uuid "8a0bc01c-5c6c-4fb9-af7c-9e0d1850bc5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLEX_WRIST" output
+			(at 88.9 148.59 0)
+			(uuid "d1ab1160-1ea2-49ec-bd2f-f94079b40b27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 118.11 58.42)
+		(size 62.23 97.79)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9d58947b-dfd0-4e0a-93bf-3f50dfcf9200")
+		(property "Sheetname" "MCU_UART"
+			(at 118.11 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_UART.kicad_sch"
+			(at 118.11 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 118.11 68.58 180)
+			(uuid "49e6112a-9d66-434f-92fc-61966daeaec7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 118.11 76.2 180)
+			(uuid "04cb49b7-3833-43f2-9d1c-795a106254e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLEX1" input
+			(at 118.11 110.49 180)
+			(uuid "a76593ec-498d-4c5c-a8ac-887f74e0e1a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLEX2" input
+			(at 118.11 118.11 180)
+			(uuid "4530afd3-e721-4e02-9c1e-39bf3dab911a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLEX3" input
+			(at 118.11 125.73 180)
+			(uuid "4a3e407a-47e5-4e61-a2fd-c6ff2b084df5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLEX4" input
+			(at 118.11 133.35 180)
+			(uuid "3b6c14d0-124c-4360-b2f6-1d892fe08cf5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLEX5" input
+			(at 118.11 140.97 180)
+			(uuid "6d93660f-3bae-4068-8630-27ef876296ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLEX_WRIST" input
+			(at 118.11 148.59 180)
+			(uuid "b0c3f220-1457-42ff-a3c7-9ab8831c0c9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 180.34 83.82 0)
+			(uuid "114ba3c7-889a-490c-a0a0-4fed361032a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 180.34 96.52 0)
+			(uuid "c93c31fc-0be1-4e2b-943b-9ce88db8bd76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IMU_INT" input
+			(at 180.34 109.22 0)
+			(uuid "92ff0d15-d7af-4137-85b4-0f90d023e8eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.82 72.39)
+		(size 55.88 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f96c9c17-127f-41fb-90fc-9ac50aafa148")
+		(property "Sheetname" "IMU_Shifters"
+			(at 210.82 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "imu_shifters.kicad_sch"
+			(at 210.82 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C_SCL" bidirectional
+			(at 210.82 83.82 180)
+			(uuid "eeb4d32f-80a2-4983-bbeb-af4dcd02f36b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_SDA" bidirectional
+			(at 210.82 96.52 180)
+			(uuid "1dfe0feb-d34b-441f-964e-ed2d674c740a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IMU_INT" output
+			(at 210.82 109.22 180)
+			(uuid "efc2c4d2-537f-4ab1-955a-90a1e2ad1f6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Robotic Arm"
+				(path "/31d63a44-2050-4a6c-94f9-c89625e4b0d0/cb3eb873-530f-4f19-a1f5-22f8c05bc5b2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 88.9 68.58)
+			(xy 118.11 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e9e40f7-2aa5-499f-b19d-4915ee433709")
+	)
+	(wire
+		(pts
+			(xy 88.9 76.2)
+			(xy 118.11 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b40dfdd4-0a18-4a3b-bc40-c8665d5dae28")
+	)
+	(wire
+		(pts
+			(xy 88.9 110.49)
+			(xy 118.11 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "294da2f7-a5c3-489a-9992-f25b10c38d09")
+	)
+	(wire
+		(pts
+			(xy 88.9 118.11)
+			(xy 118.11 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43a640e0-0b90-495f-81a1-bb15975a56d6")
+	)
+	(wire
+		(pts
+			(xy 88.9 125.73)
+			(xy 118.11 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af298930-94e4-4286-9dfc-beee07f0c799")
+	)
+	(wire
+		(pts
+			(xy 88.9 133.35)
+			(xy 118.11 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a51d2bd0-a4c9-4d53-abca-4de1fd2ab156")
+	)
+	(wire
+		(pts
+			(xy 88.9 140.97)
+			(xy 118.11 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f093bec3-e2eb-4e26-aad3-0dd57b63c108")
+	)
+	(wire
+		(pts
+			(xy 88.9 148.59)
+			(xy 118.11 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "664124a2-32e8-49f9-8186-efbbffc4e321")
+	)
+	(wire
+		(pts
+			(xy 180.34 83.82)
+			(xy 210.82 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22bde53a-25f3-41b0-848e-5179f1624ab3")
+	)
+	(wire
+		(pts
+			(xy 180.34 96.52)
+			(xy 210.82 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "232e182a-9416-474c-b2fd-e84d78cfbded")
+	)
+	(wire
+		(pts
+			(xy 180.34 109.22)
+			(xy 210.82 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5f70217-bf9a-42e8-9095-ffb8a456bc7d")
+	)
+	(text "I2C     GPIO22 clock   /   GPIO21 data"
+		(exclude_from_sim no)
+		(at 210.82 137.16 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6270fe3f-0502-4d20-9930-57b892e80470")
+	)
+	(text "INT1   GPIO4   /   Active low"
+		(exclude_from_sim no)
+		(at 210.82 144.78 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "2864be45-08ae-478e-ae17-ec1116711eca")
+	)
+	(text "IMU    Address 0x68   /   100 kHz"
+		(exclude_from_sim no)
+		(at 210.82 152.4 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+			)
+			(justify left)
+		)
+		(uuid "ba06e9c7-8d7e-4581-ac13-bfd6fcd23edc")
+	)
+)
