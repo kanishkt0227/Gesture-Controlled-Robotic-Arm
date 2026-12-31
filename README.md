@@ -19,6 +19,20 @@ Each passive flex sensor forms a voltage divider with a 12 kΩ resistor. A 100 n
 | Power | TPS22917, LT1963A and LT1962 | Controls startup and supplies the two voltage rails |
 | Reset and programming | MCP120, CH340C and USB-C | Supervises ESP32 enable and provides manual serial flashing |
 
+## How fast does the thumb channel settle?
+
+![Flex channel RC prediction with three LTspice samples](docs/thumb-transient.svg)
+
+In trial 1 of [Sensors.cir](verification/ltspice/Sensors.cir), the thumb resistance rises from 7 kΩ to 150 kΩ at 11 ms. The curve uses the 1.111 ms time constant of 150 kΩ in parallel with 12 kΩ driving 100 nF. The three dots come from the saved [LTspice measurements](verification/data/LTspice_Measurements.csv).
+
+| Time | Measurement | ADC input |
+| --- | --- | ---: |
+| 10 ms | flat1 | 2.084211 V |
+| 19 ms | settled1 | 0.245819 V |
+| 28 ms | bent1 | 0.244445 V |
+
+Eight milliseconds after the change, the remaining difference from the 28 ms reading is **1.37 mV**. To reproduce the trace, run the netlist in LTspice, select trial 1 and plot V(FLEX1). This checks the electrical filter response. Mechanical motion and wireless latency are outside this test.
+
 ## Open the design
 
 1. Clone or download this repository. Keep the seven schematic sheets together in [hardware](hardware/).
